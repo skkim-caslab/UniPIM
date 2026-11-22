@@ -7,7 +7,7 @@ __pycache__/
 venv/
 
 # ----------------------------------------------------------------------------
-# AE outputs (reference figures live in docs/figures/)
+# AE outputs
 # ----------------------------------------------------------------------------
 src/ae/figure*/*.png
 src/ae/figure*/*.pdf

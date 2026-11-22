@@ -39,7 +39,7 @@ bash run_all.sh          # writes data/synthesis/int8/*.out
 python3 ../ae/table3/make_hw_table.py
 ```
 
-Expected runtime is a few minutes. The block-size study is a separate flow
+Runtime: a few minutes. The block-size study is a separate flow
 (Yosys 0.9, OpenSTA 2.0.17, Icarus Verilog 11):
 
 ```bash
