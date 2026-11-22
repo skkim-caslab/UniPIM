@@ -1,0 +1,7 @@
+model,precision,sparsity,scope,task,acc,acc_norm,nsamples
+meta-llama/Llama-3.1-70B,INT8-w8a8,0.5,nm1:2,boolq,0.764,,500
+meta-llama/Llama-3.1-70B,INT8-w8a8,0.5,nm1:2,piqa,0.724,0.734,500
+meta-llama/Llama-3.1-70B,INT8-w8a8,0.5,nm1:2,arc_easy,0.62,0.572,500
+meta-llama/Llama-3.1-70B,INT8-w8a8,0.5,nm1:2,arc_challenge,0.308,0.354,500
+meta-llama/Llama-3.1-70B,INT8-w8a8,0.5,nm1:2,hellaswag,0.454,0.588,500
+meta-llama/Llama-3.1-70B,INT8-w8a8,0.5,nm1:2,winogrande,0.686,,500

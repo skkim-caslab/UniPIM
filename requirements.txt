@@ -1,0 +1,13 @@
+# Figures and tables (src/ae)
+matplotlib
+numpy
+pandas
+# Simulator (src/simulator); a CPU build of PyTorch is enough
+torch
+scalesim==2.0.2
+# Pruning and accuracy evaluation (src/pruning, GPU)
+transformers>=4.55,<4.58
+datasets
+accelerate
+lm_eval==0.4.12
+safetensors

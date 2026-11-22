@@ -1,0 +1,13 @@
+model,precision,sparsity,scope,task,acc,acc_norm,nsamples
+facebook/opt-6.7b,INT8-w8a8,0.115,count8,boolq,0.6577981651376147,,full
+facebook/opt-6.7b,INT8-w8a8,0.115,count8,piqa,0.7301414581066377,0.7410228509249184,full
+facebook/opt-6.7b,INT8-w8a8,0.115,count8,arc_easy,0.6212121212121212,0.553030303030303,full
+facebook/opt-6.7b,INT8-w8a8,0.115,count8,arc_challenge,0.2883959044368601,0.3165529010238908,full
+facebook/opt-6.7b,INT8-w8a8,0.115,count8,hellaswag,0.45807608046205933,0.6117307309300936,full
+facebook/opt-6.7b,INT8-w8a8,0.115,count8,winogrande,0.6179952644041041,,full
+facebook/opt-6.7b,INT8-w8a8,0.264,count8,boolq,0.6391437308868502,,full
+facebook/opt-6.7b,INT8-w8a8,0.264,count8,piqa,0.6855277475516867,0.691512513601741,full
+facebook/opt-6.7b,INT8-w8a8,0.264,count8,arc_easy,0.5345117845117845,0.4898989898989899,full
+facebook/opt-6.7b,INT8-w8a8,0.264,count8,arc_challenge,0.26109215017064846,0.2858361774744027,full
+facebook/opt-6.7b,INT8-w8a8,0.264,count8,hellaswag,0.3917546305516829,0.505875323640709,full
+facebook/opt-6.7b,INT8-w8a8,0.264,count8,winogrande,0.5808997632202052,,full

@@ -1,0 +1,13 @@
+model,datatype,wbits,abits,method,target,achieved,min_s,max_s,ndense,ppl
+bigscience/bloom-7b1,INT8,8,8,uniform,0.1,0.100,0.100,0.100,0,17.307650
+bigscience/bloom-7b1,INT8,8,8,owl,0.1,0.100,0.020,0.119,0,17.751848
+bigscience/bloom-7b1,INT8,8,8,keepdense4,0.1,0.100,0.000,0.115,4,17.760384
+bigscience/bloom-7b1,INT8,8,8,uniform,0.2,0.200,0.200,0.200,0,22.116987
+bigscience/bloom-7b1,INT8,8,8,owl,0.2,0.200,0.120,0.219,0,23.086409
+bigscience/bloom-7b1,INT8,8,8,keepdense4,0.2,0.200,0.000,0.231,4,24.108990
+bigscience/bloom-7b1,INT8,8,8,uniform,0.25,0.250,0.250,0.250,0,27.520203
+bigscience/bloom-7b1,INT8,8,8,owl,0.25,0.250,0.170,0.269,0,28.469276
+bigscience/bloom-7b1,INT8,8,8,keepdense4,0.25,0.250,0.000,0.288,4,30.781395
+bigscience/bloom-7b1,INT8,8,8,uniform,0.3,0.300,0.300,0.300,0,37.573425
+bigscience/bloom-7b1,INT8,8,8,owl,0.3,0.300,0.220,0.319,0,38.052891
+bigscience/bloom-7b1,INT8,8,8,keepdense4,0.3,0.300,0.000,0.346,4,41.877827

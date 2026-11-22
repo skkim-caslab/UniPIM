@@ -1,0 +1,9 @@
+model,precision,sparsity,group_bytes,agg,scope,ppl
+facebook/opt-6.7b,INT8-w8a8,0.05,32,sum,bank16,13.926624
+facebook/opt-6.7b,INT8-w8a8,0.10,32,sum,bank16,15.679493
+facebook/opt-6.7b,INT8-w8a8,0.125,32,sum,bank16,17.155741
+facebook/opt-6.7b,INT8-w8a8,0.15,32,sum,bank16,18.854118
+facebook/opt-6.7b,INT8-w8a8,0.20,32,sum,bank16,27.502100
+facebook/opt-6.7b,INT8-w8a8,0.25,32,sum,bank16,43.982780
+facebook/opt-6.7b,INT8-w8a8,0.30,32,sum,bank16,79.032692
+facebook/opt-6.7b,INT8-w8a8,0.375,32,sum,bank16,267.548828

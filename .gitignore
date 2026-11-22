@@ -1,0 +1,54 @@
+# ----------------------------------------------------------------------------
+# Python
+# ----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ----------------------------------------------------------------------------
+# AE outputs (reference figures live in docs/figures/)
+# ----------------------------------------------------------------------------
+src/ae/figure*/*.png
+src/ae/figure*/*.pdf
+src/ae/table*/tab_*.tex
+
+# ----------------------------------------------------------------------------
+# Simulator scratch files (src/simulator/)
+# ----------------------------------------------------------------------------
+src/simulator/logs/
+src/simulator/configs/*
+!src/simulator/configs/.gitkeep
+src/simulator/systolic_array_model/temp/*
+!src/simulator/systolic_array_model/temp/.gitkeep
+src/simulator/Tiles/test_tile/*_tp.json
+src/simulator/SRAM/
+src/simulator/*.csv
+
+# ----------------------------------------------------------------------------
+# Pruning run outputs (copy the CSVs you want to plot into data/)
+# ----------------------------------------------------------------------------
+src/pruning/*.csv
+src/pruning/*.txt
+src/pruning/kv_long/
+masks/
+moe_routes/
+models/
+
+# ----------------------------------------------------------------------------
+# Synthesis scratch files
+# ----------------------------------------------------------------------------
+src/verilog/unipim/synthesized_*.v
+src/verilog/unipim/.*.ys
+src/verilog/unipim/.*.tcl
+src/verilog/dense_stackpim16/synth_*.log
+src/verilog/dense_stackpim16/.s_*
+src/verilog/dense_stackpim16/.t_*
+
+# ----------------------------------------------------------------------------
+# Editors / OS
+# ----------------------------------------------------------------------------
+*.swp
+.DS_Store
+.vscode/
+.idea/

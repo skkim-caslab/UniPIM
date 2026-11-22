@@ -1,0 +1,13 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,count16,c4,15.607788
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,count16,c4,45.716518
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,keepdense2_count16,c4,15.054951
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,keepdense4_count16,c4,15.187147
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,keepdense8_count16,c4,15.392124
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,keepdense2_count16,c4,43.756245
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,keepdense4_count16,c4,46.674591
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,keepdense8_count16,c4,46.736851
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,row,c4,14.946104
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,row,c4,42.607025
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,owl_count16,c4,15.225863
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,owl_count16,c4,44.320103

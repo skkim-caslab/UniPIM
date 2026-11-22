@@ -1,0 +1,107 @@
+
+14. Printing statistics.
+
+=== unipim_window_ctrl ===
+
+   Number of wires:               1266
+   Number of wire bits:           1602
+   Number of public wires:          20
+   Number of public wire bits:     243
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1392
+     A2O1A1Ixp33_ASAP7_75t_SRAM      1
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM      6
+     AND2x2_ASAP7_75t_SRAM           7
+     AND3x1_ASAP7_75t_SRAM           1
+     AND4x1_ASAP7_75t_SRAM           3
+     AO211x2_ASAP7_75t_SRAM          2
+     AO21x1_ASAP7_75t_SRAM           2
+     AO221x1_ASAP7_75t_SRAM          1
+     AOI211xp5_ASAP7_75t_SRAM       13
+     AOI21xp33_ASAP7_75t_SRAM      111
+     AOI221xp5_ASAP7_75t_SRAM        4
+     AOI22xp33_ASAP7_75t_SRAM        2
+     AOI311xp33_ASAP7_75t_SRAM       6
+     DFFASRHQNx1_ASAP7_75t_SRAM     35
+     DFFHQNx1_ASAP7_75t_SRAM        96
+     INVx1_ASAP7_75t_SRAM           88
+     NAND2xp33_ASAP7_75t_SRAM       82
+     NAND3xp33_ASAP7_75t_SRAM       78
+     NAND4xp25_ASAP7_75t_SRAM       10
+     NAND5xp2_ASAP7_75t_SRAM        17
+     NOR2xp33_ASAP7_75t_SRAM        90
+     NOR3xp33_ASAP7_75t_SRAM        66
+     NOR4xp25_ASAP7_75t_SRAM       124
+     NOR5xp2_ASAP7_75t_SRAM         11
+     O2A1O1Ixp33_ASAP7_75t_SRAM      3
+     OA211x2_ASAP7_75t_SRAM          4
+     OA21x2_ASAP7_75t_SRAM           4
+     OA222x2_ASAP7_75t_SRAM          7
+     OA22x2_ASAP7_75t_SRAM           3
+     OAI211xp5_ASAP7_75t_SRAM       15
+     OAI21xp33_ASAP7_75t_SRAM       16
+     OAI221xp5_ASAP7_75t_SRAM       25
+     OAI222xp33_ASAP7_75t_SRAM     102
+     OAI22xp33_ASAP7_75t_SRAM      230
+     OAI31xp33_ASAP7_75t_SRAM        2
+     OR2x2_ASAP7_75t_SRAM           13
+     OR3x1_ASAP7_75t_SRAM           18
+     OR4x1_ASAP7_75t_SRAM           16
+     OR5x1_ASAP7_75t_SRAM            4
+     XNOR2xp5_ASAP7_75t_SRAM        57
+     XOR2xp5_ASAP7_75t_SRAM         17
+
+   Chip area for module '\unipim_window_ctrl': 150.830100
+
+Startpoint: _2618_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2613_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _2618_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
+  95.83   95.83 v _2618_/QN (DFFASRHQNx1_ASAP7_75t_SRAM)
+  44.73  140.56 ^ _1263_/Y (INVx1_ASAP7_75t_SRAM)
+  44.74  185.30 v _1315_/Y (OAI22xp33_ASAP7_75t_SRAM)
+  45.56  230.86 ^ _1318_/Y (AOI311xp33_ASAP7_75t_SRAM)
+  32.09  262.95 v _1327_/Y (AOI211xp5_ASAP7_75t_SRAM)
+  40.56  303.50 ^ _1328_/Y (AOI221xp5_ASAP7_75t_SRAM)
+  38.40  341.91 v _1329_/Y (NOR2xp33_ASAP7_75t_SRAM)
+  60.70  402.60 ^ _1331_/Y (OAI31xp33_ASAP7_75t_SRAM)
+  53.66  456.26 ^ _1383_/Y (OA22x2_ASAP7_75t_SRAM)
+  44.42  500.68 v _1385_/Y (A2O1A1O1Ixp25_ASAP7_75t_SRAM)
+  39.29  539.96 ^ _1403_/Y (A2O1A1O1Ixp25_ASAP7_75t_SRAM)
+ 277.06  817.02 ^ _1408_/Y (AND4x1_ASAP7_75t_SRAM)
+ 140.44  957.47 v _2185_/Y (NOR4xp25_ASAP7_75t_SRAM)
+  43.12 1000.58 ^ _2186_/Y (AOI21xp33_ASAP7_75t_SRAM)
+   0.00 1000.58 ^ _2613_/D (DFFASRHQNx1_ASAP7_75t_SRAM)
+        1000.58   data arrival time
+
+   1.06    1.06   clock clk (rise edge)
+   0.00    1.06   clock network delay (ideal)
+   0.00    1.06   clock reconvergence pessimism
+           1.06 ^ _2613_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
+ -40.38  -39.32   library setup time
+         -39.32   data required time
+---------------------------------------------------------
+         -39.32   data required time
+        -1000.58   data arrival time
+---------------------------------------------------------
+        -1039.90   slack (VIOLATED)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.84e-01   1.64e-02   2.62e-08   2.01e-01  61.4%
+Combinational          7.93e-02   4.71e-02   3.98e-08   1.26e-01  38.6%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.64e-01   6.35e-02   6.60e-08   3.27e-01 100.0%
+                          80.6%      19.4%       0.0%

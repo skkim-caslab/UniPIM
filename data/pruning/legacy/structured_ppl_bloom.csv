@@ -1,0 +1,7 @@
+model,precision,sparsity,group_bytes,agg,scope,ppl
+bigscience/bloom-7b1,INT8-w8a8,0.25,32,sum,count16,20.719326
+bigscience/bloom-7b1,INT8-w8a8,0.25,32,sum,count8,20.757734
+bigscience/bloom-7b1,INT8-w8a8,0.25,32,sum,count4,20.718456
+bigscience/bloom-7b1,INT8-w8a8,0.25,32,sum,count2,20.728853
+bigscience/bloom-7b1,INT8-w8a8,0.25,32,sum,count1,20.702656
+bigscience/bloom-7b1,INT8-w8a8,0.25,32,sum,row,27.716215

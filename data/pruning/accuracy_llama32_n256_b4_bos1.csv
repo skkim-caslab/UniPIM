@@ -1,0 +1,16 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,row,c4,14.782252
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,row,ptb,16.166618
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,row,wikitext2,10.521259
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,count16,c4,15.536128
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,count16,ptb,16.768564
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.10,32,sum,count16,wikitext2,10.995299
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,row,c4,41.523052
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,row,ptb,51.571926
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,row,wikitext2,42.761478
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,count16,c4,44.858166
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,count16,ptb,60.862095
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.25,32,sum,count16,wikitext2,42.974056
+meta-llama/Llama-3.1-8B,INT8-w8a8,0,32,sum,row,c4,9.675194
+meta-llama/Llama-3.1-8B,INT8-w8a8,0,32,sum,row,ptb,11.261227
+meta-llama/Llama-3.1-8B,INT8-w8a8,0,32,sum,row,wikitext2,6.323128

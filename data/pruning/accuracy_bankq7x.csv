@@ -1,0 +1,4 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+Qwen/Qwen2.5-7B,INT8-w8a8,0.25,32,sum,row,c4,24.222515
+Qwen/Qwen2.5-7B,INT8-w8a8,0.25,32,sum,count8,c4,24.442593
+Qwen/Qwen2.5-7B,INT8-w8a8,0.25,32,sum,count16,c4,24.416964

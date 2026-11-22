@@ -1,0 +1,10 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.616,0,sum,unstr,c4,23.684168
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.616,0,sum,unstr,ptb,24.271029
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.616,0,sum,unstr,wikitext2,17.223913
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.726,0,sum,unstr,c4,64.484367
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.726,0,sum,unstr,ptb,74.585663
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.726,0,sum,unstr,wikitext2,69.159203
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.774,0,sum,unstr,c4,110.976891
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.774,0,sum,unstr,ptb,165.623138
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.774,0,sum,unstr,wikitext2,142.858063

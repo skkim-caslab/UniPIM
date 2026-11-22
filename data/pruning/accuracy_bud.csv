@@ -1,0 +1,16 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+facebook/opt-6.7b,INT8-w8a8,0.15,32,sum,row,c4,18.020947
+facebook/opt-6.7b,INT8-w8a8,0.20,32,sum,row,c4,20.357836
+facebook/opt-6.7b,INT8-w8a8,0.30,32,sum,row,c4,39.941658
+bigscience/bloom-7b1,INT8-w8a8,0.15,32,sum,row,c4,19.314341
+bigscience/bloom-7b1,INT8-w8a8,0.20,32,sum,row,c4,22.203083
+bigscience/bloom-7b1,INT8-w8a8,0.30,32,sum,row,c4,37.840103
+meta-llama/Llama-3.2-3B,INT8-w8a8,0.15,32,sum,row,c4,27.560808
+meta-llama/Llama-3.2-3B,INT8-w8a8,0.20,32,sum,row,c4,43.037163
+meta-llama/Llama-3.2-3B,INT8-w8a8,0.30,32,sum,row,c4,118.546555
+Qwen/Qwen2.5-7B,INT8-w8a8,0.15,32,sum,row,c4,15.984109
+Qwen/Qwen2.5-7B,INT8-w8a8,0.20,32,sum,row,c4,18.893284
+Qwen/Qwen2.5-7B,INT8-w8a8,0.30,32,sum,row,c4,33.614239
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.15,32,sum,row,c4,43.519810
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.20,32,sum,row,c4,52.239216
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.30,32,sum,row,c4,95.899529

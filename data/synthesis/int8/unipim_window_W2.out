@@ -1,0 +1,52 @@
+
+14. Printing statistics.
+
+=== unipim_window ===
+
+   Number of wires:               3866
+   Number of wire bits:           6883
+   Number of public wires:          12
+   Number of public wire bits:    2496
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6444
+     A2O1A1Ixp33_ASAP7_75t_SRAM     13
+     AND2x2_ASAP7_75t_SRAM          14
+     AND3x1_ASAP7_75t_SRAM           2
+     AND4x1_ASAP7_75t_SRAM           4
+     AND5x1_ASAP7_75t_SRAM           3
+     AO21x1_ASAP7_75t_SRAM           3
+     AO22x1_ASAP7_75t_SRAM           4
+     AOI211xp5_ASAP7_75t_SRAM       12
+     AOI21xp33_ASAP7_75t_SRAM      436
+     AOI221xp5_ASAP7_75t_SRAM        4
+     AOI22xp33_ASAP7_75t_SRAM        5
+     DFFASRHQNx1_ASAP7_75t_SRAM     11
+     DFFHQNx1_ASAP7_75t_SRAM       536
+     INVx1_ASAP7_75t_SRAM          287
+     NAND2xp33_ASAP7_75t_SRAM     2259
+     NAND3xp33_ASAP7_75t_SRAM        6
+     NAND4xp25_ASAP7_75t_SRAM        2
+     NAND5xp2_ASAP7_75t_SRAM        10
+     NOR2xp33_ASAP7_75t_SRAM       465
+     NOR3xp33_ASAP7_75t_SRAM         8
+     NOR4xp25_ASAP7_75t_SRAM         6
+     NOR5xp2_ASAP7_75t_SRAM         11
+     O2A1O1Ixp33_ASAP7_75t_SRAM      5
+     OA211x2_ASAP7_75t_SRAM          4
+     OA21x2_ASAP7_75t_SRAM           4
+     OAI211xp5_ASAP7_75t_SRAM        8
+     OAI21xp33_ASAP7_75t_SRAM     2241
+     OAI221xp5_ASAP7_75t_SRAM        3
+     OAI22xp33_ASAP7_75t_SRAM        4
+     OAI321xp33_ASAP7_75t_SRAM       1
+     OR2x2_ASAP7_75t_SRAM            2
+     OR3x1_ASAP7_75t_SRAM            3
+     OR4x1_ASAP7_75t_SRAM            2
+     OR5x1_ASAP7_75t_SRAM            2
+     XNOR2xp5_ASAP7_75t_SRAM        40
+     XOR2xp5_ASAP7_75t_SRAM         24
+
+   Chip area for module '\unipim_window': 548.937000
+

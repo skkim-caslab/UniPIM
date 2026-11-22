@@ -1,0 +1,13 @@
+model,datatype,wbits,abits,method,target,achieved,min_s,max_s,ndense,ppl
+meta-llama/Llama-3.1-8B,INT8,8,8,uniform,0.1,0.100,0.100,0.100,0,14.906971
+meta-llama/Llama-3.1-8B,INT8,8,8,owl,0.1,0.100,0.020,0.126,0,14.476579
+meta-llama/Llama-3.1-8B,INT8,8,8,keepdense4,0.1,0.100,0.000,0.114,4,14.146270
+meta-llama/Llama-3.1-8B,INT8,8,8,uniform,0.2,0.200,0.200,0.200,0,27.494137
+meta-llama/Llama-3.1-8B,INT8,8,8,owl,0.2,0.200,0.120,0.226,0,26.468275
+meta-llama/Llama-3.1-8B,INT8,8,8,keepdense4,0.2,0.200,0.000,0.229,4,26.223249
+meta-llama/Llama-3.1-8B,INT8,8,8,uniform,0.25,0.250,0.250,0.250,0,43.804604
+meta-llama/Llama-3.1-8B,INT8,8,8,owl,0.25,0.250,0.170,0.276,0,41.229790
+meta-llama/Llama-3.1-8B,INT8,8,8,keepdense4,0.25,0.250,0.000,0.286,4,39.887016
+meta-llama/Llama-3.1-8B,INT8,8,8,uniform,0.3,0.300,0.300,0.300,0,69.889793
+meta-llama/Llama-3.1-8B,INT8,8,8,owl,0.3,0.300,0.220,0.326,0,66.869408
+meta-llama/Llama-3.1-8B,INT8,8,8,keepdense4,0.3,0.300,0.000,0.343,4,62.275551

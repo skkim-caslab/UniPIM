@@ -1,0 +1,4 @@
+# The image only installs the toolchain; the repository is bind-mounted at
+# runtime (see README). Exclude everything from the build context so that
+# `docker build` stays fast.
+*

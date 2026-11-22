@@ -1,0 +1,13 @@
+model,precision,sparsity,scope,task,acc,acc_norm,nsamples
+meta-llama/Llama-3.1-8B,INT8-w4a4,0.0,row,boolq,0.5149847094801223,,full
+meta-llama/Llama-3.1-8B,INT8-w4a4,0.0,row,piqa,0.5870511425462459,0.5865070729053319,full
+meta-llama/Llama-3.1-8B,INT8-w4a4,0.0,row,arc_easy,0.41245791245791247,0.38636363636363635,full
+meta-llama/Llama-3.1-8B,INT8-w4a4,0.0,row,arc_challenge,0.21331058020477817,0.257679180887372,full
+meta-llama/Llama-3.1-8B,INT8-w4a4,0.0,row,hellaswag,0.3376817367058355,0.41734714200358497,full
+meta-llama/Llama-3.1-8B,INT8-w4a4,0.0,row,winogrande,0.5122336227308603,,full
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.5,row,boolq,0.3782874617737003,,full
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.5,row,piqa,0.5402611534276387,0.5272034820457019,full
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.5,row,arc_easy,0.2706228956228956,0.29335016835016836,full
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.5,row,arc_challenge,0.19795221843003413,0.23122866894197952,full
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.5,row,hellaswag,0.26468830910177255,0.2746464847639912,full
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.5,row,winogrande,0.5303867403314917,,full

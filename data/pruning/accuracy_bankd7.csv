@@ -1,0 +1,5 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.25,32,sum,row,c4,67.354683
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.25,32,sum,count1,c4,67.049622
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.25,32,sum,count2,c4,69.381233
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,INT8-w8a8,0.25,32,sum,count4,c4,69.028267

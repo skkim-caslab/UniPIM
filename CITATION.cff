@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory"
+repository-code: "https://github.com/skkim-caslab/UniPIM"
+authors:
+  - family-names: Kim
+    given-names: Seulki
+    affiliation: DGIST
+  - family-names: Jang
+    given-names: Yewon
+    affiliation: Yonsei University
+  - family-names: Jeon
+    given-names: Yunhyeong
+    affiliation: DGIST
+  - family-names: Ryu
+    given-names: Kyeonghyeon
+    affiliation: DGIST
+  - family-names: Kim
+    given-names: Daehoon
+    affiliation: Yonsei University
+preferred-citation:
+  type: conference-paper
+  title: "UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory"
+  authors:
+    - family-names: Kim
+      given-names: Seulki
+    - family-names: Jang
+      given-names: Yewon
+    - family-names: Jeon
+      given-names: Yunhyeong
+    - family-names: Ryu
+      given-names: Kyeonghyeon
+    - family-names: Kim
+      given-names: Daehoon
+  collection-title: "IEEE International Symposium on High-Performance Computer Architecture (HPCA)"
+  conference:
+    name: "HPCA 2027"
+  publisher:
+    name: IEEE
+  year: 2027
+  url: "https://caslab-yonsei.github.io/publications/hpca27-skim/"

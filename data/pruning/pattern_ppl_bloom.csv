@@ -1,0 +1,10 @@
+model,datatype,wbits,abits,pattern,sparsity,nm,group_bytes,agg,ppl
+bigscience/bloom-7b1,INT8,8,8,unstructured,0.125,,0,sum,15.346164
+bigscience/bloom-7b1,INT8,8,8,structured,0.125,1:8,0,sum,15.385524
+bigscience/bloom-7b1,INT8,8,8,block,0.125,,32,sum,18.177778
+bigscience/bloom-7b1,INT8,8,8,unstructured,0.25,,0,sum,15.442766
+bigscience/bloom-7b1,INT8,8,8,structured,0.25,2:8,0,sum,15.575318
+bigscience/bloom-7b1,INT8,8,8,block,0.25,,32,sum,27.716215
+bigscience/bloom-7b1,INT8,8,8,unstructured,0.375,,0,sum,15.784184
+bigscience/bloom-7b1,INT8,8,8,structured,0.375,3:8,0,sum,16.161053
+bigscience/bloom-7b1,INT8,8,8,block,0.375,,32,sum,81.059204

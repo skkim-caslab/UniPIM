@@ -1,0 +1,5 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,INT8-w8a8,0.25,32,sum,row,c4,74.080261
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,INT8-w8a8,0.25,32,sum,count1,c4,89.960663
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,INT8-w8a8,0.25,32,sum,count2,c4,90.647949
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,INT8-w8a8,0.25,32,sum,count4,c4,87.719521

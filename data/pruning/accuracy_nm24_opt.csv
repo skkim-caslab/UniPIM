@@ -1,0 +1,4 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+facebook/opt-6.7b,INT8-w8a8,0.50,-,sum,nm2:4,c4,18.181871
+facebook/opt-6.7b,INT8-w8a8,0.50,-,sum,nm2:4,ptb,25.373621
+facebook/opt-6.7b,INT8-w8a8,0.50,-,sum,nm2:4,wikitext2,16.151009

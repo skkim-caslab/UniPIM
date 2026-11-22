@@ -1,0 +1,13 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+bigscience/bloom-7b1,INT8-w8a8,0.10,16,sum,row,c4,16.596989
+bigscience/bloom-7b1,INT8-w8a8,0.10,16,sum,row,ptb,24.635550
+bigscience/bloom-7b1,INT8-w8a8,0.10,16,sum,row,wikitext2,12.991727
+bigscience/bloom-7b1,INT8-w8a8,0.10,16,sum,count16,c4,16.465851
+bigscience/bloom-7b1,INT8-w8a8,0.10,16,sum,count16,ptb,24.289164
+bigscience/bloom-7b1,INT8-w8a8,0.10,16,sum,count16,wikitext2,12.848759
+bigscience/bloom-7b1,INT8-w8a8,0.25,16,sum,row,c4,22.480494
+bigscience/bloom-7b1,INT8-w8a8,0.25,16,sum,row,ptb,38.310722
+bigscience/bloom-7b1,INT8-w8a8,0.25,16,sum,row,wikitext2,19.580877
+bigscience/bloom-7b1,INT8-w8a8,0.25,16,sum,count16,c4,19.377735
+bigscience/bloom-7b1,INT8-w8a8,0.25,16,sum,count16,ptb,30.667603
+bigscience/bloom-7b1,INT8-w8a8,0.25,16,sum,count16,wikitext2,16.425850

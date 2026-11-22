@@ -1,0 +1,7 @@
+model,precision,sparsity,scope,task,acc,acc_norm,nsamples
+allenai/OLMoE-1B-7B-0924,INT8-w8a8,0,row,boolq,0.7428134556574923,,full
+allenai/OLMoE-1B-7B-0924,INT8-w8a8,0,row,piqa,0.8008705114254625,0.8101196953210011,full
+allenai/OLMoE-1B-7B-0924,INT8-w8a8,0,row,arc_easy,0.7803030303030303,0.7672558922558923,full
+allenai/OLMoE-1B-7B-0924,INT8-w8a8,0,row,arc_challenge,0.46245733788395904,0.48464163822525597,full
+allenai/OLMoE-1B-7B-0924,INT8-w8a8,0,row,hellaswag,0.581557458673571,0.7714598685520813,full
+allenai/OLMoE-1B-7B-0924,INT8-w8a8,0,row,winogrande,0.681136543014996,,full

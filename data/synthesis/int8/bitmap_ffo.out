@@ -1,0 +1,81 @@
+
+14. Printing statistics.
+
+=== bitmap_ffo ===
+
+   Number of wires:                493
+   Number of wire bits:            785
+   Number of public wires:           4
+   Number of public wire bits:     296
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                494
+     A2O1A1Ixp33_ASAP7_75t_SRAM     15
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM      2
+     AND2x2_ASAP7_75t_SRAM           2
+     AOI211xp5_ASAP7_75t_SRAM       31
+     AOI21xp33_ASAP7_75t_SRAM      106
+     INVx1_ASAP7_75t_SRAM          140
+     NAND2xp33_ASAP7_75t_SRAM        4
+     NAND3xp33_ASAP7_75t_SRAM        3
+     NAND4xp25_ASAP7_75t_SRAM        1
+     NOR2xp33_ASAP7_75t_SRAM        38
+     NOR3xp33_ASAP7_75t_SRAM        18
+     NOR4xp25_ASAP7_75t_SRAM         3
+     O2A1O1Ixp33_ASAP7_75t_SRAM     31
+     OA211x2_ASAP7_75t_SRAM          1
+     OA21x2_ASAP7_75t_SRAM           6
+     OAI21xp33_ASAP7_75t_SRAM       91
+     OAI31xp33_ASAP7_75t_SRAM        2
+
+   Chip area for module '\bitmap_ffo': 32.892480
+
+Startpoint: full_bitmap[130] (input port)
+Endpoint: dest_row[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v full_bitmap[130] (in)
+  13.11   13.11 ^ _618_/Y (OAI21xp33_ASAP7_75t_SRAM)
+  15.10   28.21 v _619_/Y (AOI21xp33_ASAP7_75t_SRAM)
+  28.67   56.88 ^ _621_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
+  37.90   94.78 ^ _622_/Y (OA21x2_ASAP7_75t_SRAM)
+  19.95  114.72 v _654_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  21.71  136.43 ^ _685_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  24.30  160.73 v _716_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  23.06  183.79 ^ _749_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  25.13  208.92 v _782_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  21.89  230.81 ^ _815_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  25.05  255.86 v _848_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  21.88  277.75 ^ _881_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  24.30  302.05 v _914_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  27.01  329.06 ^ _947_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+   0.00  329.06 ^ dest_row[0] (out)
+         329.06   data arrival time
+
+   1.06    1.06   clock clk (rise edge)
+   0.00    1.06   clock network delay (ideal)
+   0.00    1.06   clock reconvergence pessimism
+  -2.00   -0.94   output external delay
+          -0.94   data required time
+---------------------------------------------------------
+          -0.94   data required time
+        -329.06   data arrival time
+---------------------------------------------------------
+        -329.99   slack (VIOLATED)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          1.26e-14   6.04e-15   1.25e-08   1.25e-08 100.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.26e-14   6.04e-15   1.25e-08   1.25e-08 100.0%
+                           0.0%       0.0%     100.0%

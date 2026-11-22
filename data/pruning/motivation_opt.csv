@@ -1,0 +1,10 @@
+model,precision,wbits,abits,pattern,sparsity,group_bytes,agg,ppl
+facebook/opt-6.7b,FP16,16,16,dense,0,0,-,12.712811
+facebook/opt-6.7b,INT8,8,8,dense,0,0,-,13.301024
+facebook/opt-6.7b,INT4,4,4,dense,0,0,-,262497.5
+facebook/opt-6.7b,MIXED,8,4,dense,0,0,-,251288.4375
+facebook/opt-6.7b,MIXED,4,8,dense,0,0,-,15.099688
+facebook/opt-6.7b,INT8,8,8,block,0.1,32,sum,16.027735
+facebook/opt-6.7b,INT8,8,8,block,0.2,32,sum,20.357836
+facebook/opt-6.7b,INT8,8,8,block,0.3,32,sum,39.604385
+facebook/opt-6.7b,INT8,8,8,block,0.4,32,sum,146.775894

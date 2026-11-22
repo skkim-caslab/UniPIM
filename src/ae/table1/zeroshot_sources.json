@@ -1,0 +1,739 @@
+{
+  "schema_version": 1,
+  "purpose": "Pins the zero-shot result file (and its SHA-256) behind every cell of Table I; make_zeroshot_table.py refuses to run if a source is missing or changed.",
+  "metrics": {
+    "boolq": "acc",
+    "piqa": "acc",
+    "arc_easy": "acc_norm",
+    "arc_challenge": "acc_norm",
+    "hellaswag": "acc_norm",
+    "winogrande": "acc"
+  },
+  "sources_sha256": {
+    "data/pruning/zeroshot_optzs.csv": "30cab7d9aa402bbefbe166ddf45afe1f626ab0586c951b0c0591d8aa66637749",
+    "data/pruning/zeroshot_e13_patterns.csv": "a0a03152064c1df407d933fc9a9952cc2613df41969fa179af40db529fe0fb68",
+    "data/zeroshot/opt77csr_gpu4/zeroshot_revp_opt77csr_n128_b4_defaultbos.csv": "cb90de46c4bffc48ddbb61f2f56c6da02d11e42c93017c416d348257af6a6bd3",
+    "data/zeroshot/opt77coo_gpu4/zeroshot_revp_opt77coo_n128_b4_defaultbos.csv": "5dae9d00b4b9149895cdc083b6aec491276786c4ea0fb184fbd09549931ef440",
+    "data/zeroshot/opt77psync_gpu4/zeroshot_revp_opt77psync_n128_b4_defaultbos.csv": "77fcffff73aad85c22eb50a138ded5567d90450b5c412b2d580983de5af01225",
+    "data/zeroshot/opt77sabza_gpu4/zeroshot_revp_opt77sabza_n128_b4_defaultbos.csv": "09c18e9de78a54a9cdff67cc6a99d9f43d7e5724f297690bd68efce23678d53a",
+    "data/pruning/zeroshot_opt.csv": "4e774868cef38ff7d400ead5b782ad551461a0124e1f8df5849f92cf707444d7",
+    "data/pruning/zeroshot_physmatch_opt.csv": "3c99733b8d35d9e3424459f385531ded9cff2169826a05fd9ac8305f31d5b0e5",
+    "data/pruning/zeroshot_llama32_n256_b4_bos1.csv": "58630030f76d2cd6500e1d20e8e720332dece8d7262f40f72ea1d5d6af816b02",
+    "data/pruning/zeroshot_llamazs.csv": "fe657acdb5049e620c30e55139d4ad0b11f1e7f8799219c6e907d96c80c7a7ae",
+    "data/pruning/zeroshot_llama.csv": "52f806869e0a9058180627dac9791e33b6fca18c17fa653b1385a4e46753bca7",
+    "data/pruning/zeroshot_physmatch_llama.csv": "86644a53f975ae8108002ed14a8f92de598575151ab2903271addc8c530faf27",
+    "data/zeroshot/l8csr60_gpu2/zeroshot_revp_l8csr60_n256_b4_bos1.csv": "7ce0a436bf3cde2e8b035b0324edfda25fa741a751ade1dea27c9a2767179737",
+    "data/zeroshot/l8coo60_gpu2/zeroshot_revp_l8coo60_n256_b4_bos1.csv": "713f62031090e042954334c2acfe38d545aebed6b36ce81418769536f6c47313",
+    "data/zeroshot/l8psync60_gpu2/zeroshot_revp_l8psync60_n256_b4_bos1.csv": "d847926cbd3fc04b1832c8321ce22457dae0857dd2db8c27bc8a7bde4afb018f",
+    "data/zeroshot/l8abw60_gpu2/zeroshot_revp_l8abw60_n256_b4_bos1.csv": "84ea167271066c36130d004216f2dfbc7d22b328db53c89f51e18b8116b40eca",
+    "data/zeroshot/l70dense_gpu5/zeroshot_revp_l70dense_n128_b16_nobos_lim500.csv": "faad5671fca3702a0e9b5df85c6b25f5ae6926b43371ae0291dc73cc018315d0",
+    "data/zeroshot/l70sdp_gpu5/zeroshot_revp_l70sdp_n128_b16_nobos_lim500.csv": "12c55ceb4a11ba0c6999bdbcc415c1813a9b04d20cd7c858cc8dbe832c26ebd5",
+    "data/zeroshot/l70w8a4_gpu5/zeroshot_revp_l70w8a4_n128_b16_nobos_lim500.csv": "396b867dd6dfb10b09c8c9b5befda97d4acc3247da30f6c2f834f6cc4da12488",
+    "data/zeroshot/l70w4a4_gpu5/zeroshot_revp_l70w4a4_n128_b16_nobos_lim500.csv": "fdf080cbbb97796dfe1e7036b7ca417be4411f94b7244773db96944f7dfc7b29",
+    "data/zeroshot/l70csr_gpu6/zeroshot_revp_l70csr_n128_b16_nobos_lim500.csv": "221682ba385b365a996a92c787b42a70ea245aea0b889323e855c7fd40b8ffe7",
+    "data/zeroshot/l70coo_gpu5/zeroshot_revp_l70coo_n128_b16_nobos_lim500.csv": "8d3eea50ea6906e58d88ba1e54cb1e2df7c4e9a3f6bad391781e302b17ee5d2c",
+    "data/zeroshot/l70psync_gpu5/zeroshot_revp_l70psync_n128_b16_nobos_lim500.csv": "8647f08dae9a1b99ae18325610d5dbc43f8604fe6b25cf461bfa1906c2c7ec52",
+    "data/zeroshot/l70sabza_gpu5/zeroshot_revp_l70sabza_n128_b16_nobos_lim500.csv": "8dd0423189907c63bd09e3b6c8a64c0d8b1bf505cee250c05581633745dcd3bf",
+    "data/zeroshot/l70row_gpu5/zeroshot_revp_l70row_n128_b16_nobos_lim500.csv": "75a8727dfcae8888ce4212e418eee0cad45415499e04bd4dd4b81b1e251cb71c",
+    "data/zeroshot/l70ab_gpu5/zeroshot_revp_l70ab_n128_b16_nobos_lim500.csv": "0abe13733e73b73cea8b8eef15bd3a84ef01f64c8a2489b361ea53a7c1299543",
+    "data/zeroshot/l70abw_gpu5/zeroshot_revp_l70abw_n128_b16_nobos_lim500.csv": "86be993ad19965ec7473695d75e15b26795dcd2e487f67d2e911b6554fdbe580",
+    "data/zeroshot/l70csr60_gpu6/zeroshot_revp_l70csr60_n128_b16_nobos_lim500.csv": "23ecdf18698073ed77dac61160949463b6fa5b929166c0a5171a78bd964616d5",
+    "data/zeroshot/l70coo60_gpu6/zeroshot_revp_l70coo60_n128_b16_nobos_lim500.csv": "c1e631a103ce425f665c2cd1ea0002ca7914bc3e4595c0bb9f17109174e94dc1",
+    "data/zeroshot/l70psync60_gpu5/zeroshot_revp_l70psync60_n128_b16_nobos_lim500.csv": "75b90fa9326b78215d0a1d1ebcaa8ef6779f62fe3dcb15886466641f2a8419e7",
+    "data/zeroshot/l70sabza60_gpu5/zeroshot_revp_l70sabza60_n128_b16_nobos_lim500.csv": "a0652cab2cbf1648645b3176bc150f55fdbe5dfe8e19a51aad2b94f5b1c4badf",
+    "data/zeroshot/l70row60_gpu5/zeroshot_revp_l70row60_n128_b16_nobos_lim500.csv": "c6583141edfc4e027d6d6703e9f6e378592cf40b6ca2e09386282a358df474d0",
+    "data/zeroshot/l70ab60_gpu5/zeroshot_revp_l70ab60_n128_b16_nobos_lim500.csv": "6a60df4c848394001bacdbb1e57c3f0c7deae6a032d06abedd4e81329463da35",
+    "data/zeroshot/l70abw60_gpu5/zeroshot_revp_l70abw60_n128_b16_nobos_lim500.csv": "6469621555018e891ac303f8bcee9e9603a51b23fa79137881b9685bbd00db20",
+    "data/zeroshot/opt24_gpu4/zeroshot_revp_opt24_n128_b4_defaultbos.csv": "919996290d4cb56e2d9b3b7606bff984a80402e56f85c595e62bb10acd309f4a",
+    "data/zeroshot/ll24_gpu3/zeroshot_revp_ll24_n256_b4_bos1.csv": "15ad143c4044d357effd2188b6f1ca9563f4fdfa13e1d658015518751630bebe",
+    "data/zeroshot/l70nm24_gpu6/zeroshot_revp_l70nm24_n128_b16_nobos_lim500.csv": "5b283526ecd0bf5b138c289e54d318753eada2c6aae5d2b4a1da01097ba76aee",
+    "data/zeroshot/l32kd256_gpu2/zeroshot_revp_l32kd256_n256_b4_bos1.csv": "9ad3797c6f4062b60d115da21093322df7c488b4a1931c60faf3e9fd266ca13b",
+    "data/zeroshot/l32wkd256_gpu2/zeroshot_revp_l32wkd256_n256_b4_bos1.csv": "c67ce61febcac7e786f7ee48a5df6838780a3781f41353a129f05077d4099565",
+    "data/zeroshot/l70m16a_gpu5/zeroshot_revp_l70m16a_n128_b16_nobos_lim500.csv": "5096b43c8723f9a9bc90f5560ee5d98ad95e35810452a5ef484b1fc7d36e7013",
+    "data/zeroshot/l70m16r_gpu5/zeroshot_revp_l70m16r_n128_b16_nobos_lim500.csv": "1623709c733c6f124d0646d19a1aa295c88b58100fea0b81c43f007f0caf8927",
+    "data/zeroshot/l70m16w_gpu5/zeroshot_revp_l70m16w_n128_b16_nobos_lim500.csv": "0c3b4dc4747240e5e125bb3c2f311345f7c6c6260d4bf2ecde5ef0da70772fc3",
+    "data/zeroshot/mgr16_gpu2/zeroshot_revp_mgr16_n256_b4_bos1.csv": "9ea70150948e68a3f76e441518990ad95f41d68741a71a9ab7dedb7094ef95c2",
+    "data/zeroshot/ml16w_gpu2/zeroshot_revp_ml16w_n256_b4_bos1.csv": "bb6602763df5b9bdbe73a84e3472f41ce1beaa315413a93ffdec95a0ca0a8f24",
+    "data/zeroshot/mopt16_gpu1/zeroshot_revp_mopt16_n128_b4_defaultbos.csv": "010915289da1a1acc62bafafdd09fbc4e439c17b72eb024c7c5f9408b75b2e32",
+    "data/zeroshot/mopt16w_gpu1/zeroshot_revp_mopt16w_n128_b4_defaultbos.csv": "626c8b0628ce132674c7ac81d09423a1aadb1a4c7580bcf3b2005e64c8843228",
+    "data/zeroshot/lkd2_16_c8_gpu2/zeroshot_revp_lkd2_16_c8_n256_b4_bos1.csv": "39da72295efe8530b27276e972e702fd43a4b24205b347b665d733c9d2995025",
+    "data/zeroshot/lkd2_16_c16_gpu2/zeroshot_revp_lkd2_16_c16_n256_b4_bos1.csv": "d4b8a99ef83cb38d305f38e20fc91954d4ff3526ba740751b88883c982516c4f"
+  },
+  "points": [
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a4",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w4a4",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.5,
+      "scope": "nm1:2",
+      "source": "data/pruning/zeroshot_e13_patterns.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_exact_original"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.616,
+      "scope": "unstr",
+      "source": "data/zeroshot/opt77csr_gpu4/zeroshot_revp_opt77csr_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.774,
+      "scope": "unstr",
+      "source": "data/zeroshot/opt77coo_gpu4/zeroshot_revp_opt77coo_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.726,
+      "scope": "unstr",
+      "source": "data/zeroshot/opt77psync_gpu4/zeroshot_revp_opt77psync_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "set10",
+      "source": "data/zeroshot/opt77sabza_gpu4/zeroshot_revp_opt77sabza_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "count16",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "count8",
+      "source": "data/pruning/zeroshot_opt.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.68,
+      "scope": "unstr",
+      "source": "data/pruning/zeroshot_physmatch_opt.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.812,
+      "scope": "unstr",
+      "source": "data/pruning/zeroshot_physmatch_opt.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.771,
+      "scope": "unstr",
+      "source": "data/pruning/zeroshot_physmatch_opt.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "set8",
+      "source": "data/pruning/zeroshot_e13_patterns.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_exact_original"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "count16",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "count8",
+      "source": "data/pruning/zeroshot_optzs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_llama32_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a4",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_llamazs.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w4a4",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_llama.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "historical_only"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.5,
+      "scope": "nm1:2",
+      "source": "data/pruning/zeroshot_e13_patterns.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_exact_original"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.616,
+      "scope": "unstr",
+      "source": "data/pruning/zeroshot_physmatch_llama.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.774,
+      "scope": "unstr",
+      "source": "data/pruning/zeroshot_physmatch_llama.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.726,
+      "scope": "unstr",
+      "source": "data/pruning/zeroshot_physmatch_llama.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "set10",
+      "source": "data/pruning/zeroshot_e13_patterns.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_exact_original"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_llama32_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "keepdense4_count16",
+      "source": "data/zeroshot/l32kd256_gpu2/zeroshot_revp_l32kd256_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "keepdense4_count8",
+      "source": "data/zeroshot/l32wkd256_gpu2/zeroshot_revp_l32wkd256_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.68,
+      "scope": "unstr",
+      "source": "data/zeroshot/l8csr60_gpu2/zeroshot_revp_l8csr60_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.812,
+      "scope": "unstr",
+      "source": "data/zeroshot/l8coo60_gpu2/zeroshot_revp_l8coo60_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.771,
+      "scope": "unstr",
+      "source": "data/zeroshot/l8psync60_gpu2/zeroshot_revp_l8psync60_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "set8",
+      "source": "data/pruning/zeroshot_e13_patterns.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_exact_original"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "row",
+      "source": "data/pruning/zeroshot_llama32_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "count16",
+      "source": "data/pruning/zeroshot_llama32_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "legacy_sidecar"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "count8",
+      "source": "data/zeroshot/l8abw60_gpu2/zeroshot_revp_l8abw60_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/zeroshot/l70dense_gpu5/zeroshot_revp_l70dense_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.5,
+      "scope": "nm1:2",
+      "source": "data/zeroshot/l70sdp_gpu5/zeroshot_revp_l70sdp_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a4",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/zeroshot/l70w8a4_gpu5/zeroshot_revp_l70w8a4_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w4a4",
+      "sparsity": 0.0,
+      "scope": "row",
+      "source": "data/zeroshot/l70w4a4_gpu5/zeroshot_revp_l70w4a4_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.634,
+      "scope": "unstr",
+      "source": "data/zeroshot/l70csr_gpu6/zeroshot_revp_l70csr_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.787,
+      "scope": "unstr",
+      "source": "data/zeroshot/l70coo_gpu5/zeroshot_revp_l70coo_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.726,
+      "scope": "unstr",
+      "source": "data/zeroshot/l70psync_gpu5/zeroshot_revp_l70psync_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "set10",
+      "source": "data/zeroshot/l70sabza_gpu5/zeroshot_revp_l70sabza_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "row",
+      "source": "data/zeroshot/l70row_gpu5/zeroshot_revp_l70row_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "count16",
+      "source": "data/zeroshot/l70ab_gpu5/zeroshot_revp_l70ab_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.1,
+      "scope": "count8",
+      "source": "data/zeroshot/l70abw_gpu5/zeroshot_revp_l70abw_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.695,
+      "scope": "unstr",
+      "source": "data/zeroshot/l70csr60_gpu6/zeroshot_revp_l70csr60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.822,
+      "scope": "unstr",
+      "source": "data/zeroshot/l70coo60_gpu6/zeroshot_revp_l70coo60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.771,
+      "scope": "unstr",
+      "source": "data/zeroshot/l70psync60_gpu5/zeroshot_revp_l70psync60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "set8",
+      "source": "data/zeroshot/l70sabza60_gpu5/zeroshot_revp_l70sabza60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "row",
+      "source": "data/zeroshot/l70row60_gpu5/zeroshot_revp_l70row60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "count16",
+      "source": "data/zeroshot/l70ab60_gpu5/zeroshot_revp_l70ab60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.25,
+      "scope": "count8",
+      "source": "data/zeroshot/l70abw60_gpu5/zeroshot_revp_l70abw60_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "row@16",
+      "source": "data/zeroshot/mopt16_gpu1/zeroshot_revp_mopt16_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "count16@16",
+      "source": "data/zeroshot/mopt16_gpu1/zeroshot_revp_mopt16_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "row@16",
+      "source": "data/zeroshot/mopt16_gpu1/zeroshot_revp_mopt16_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "count16@16",
+      "source": "data/zeroshot/mopt16_gpu1/zeroshot_revp_mopt16_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "row@16",
+      "source": "data/zeroshot/mgr16_gpu2/zeroshot_revp_mgr16_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "row@16",
+      "source": "data/zeroshot/mgr16_gpu2/zeroshot_revp_mgr16_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "count16@16",
+      "source": "data/zeroshot/mgr16_gpu2/zeroshot_revp_mgr16_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "count8@16",
+      "source": "data/zeroshot/mopt16w_gpu1/zeroshot_revp_mopt16w_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "count8@16",
+      "source": "data/zeroshot/mopt16w_gpu1/zeroshot_revp_mopt16w_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "keepdense2_count16@16",
+      "source": "data/zeroshot/lkd2_16_c16_gpu2/zeroshot_revp_lkd2_16_c16_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "keepdense2_count8@16",
+      "source": "data/zeroshot/lkd2_16_c8_gpu2/zeroshot_revp_lkd2_16_c8_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "row@16",
+      "source": "data/zeroshot/l70m16r_gpu5/zeroshot_revp_l70m16r_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "count8@16",
+      "source": "data/zeroshot/ml16w_gpu2/zeroshot_revp_ml16w_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "count16@16",
+      "source": "data/zeroshot/l70m16a_gpu5/zeroshot_revp_l70m16a_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.115,
+      "scope": "count8@16",
+      "source": "data/zeroshot/l70m16w_gpu5/zeroshot_revp_l70m16w_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "row@16",
+      "source": "data/zeroshot/l70m16r_gpu5/zeroshot_revp_l70m16r_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "count16@16",
+      "source": "data/zeroshot/l70m16a_gpu5/zeroshot_revp_l70m16a_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.264,
+      "scope": "count8@16",
+      "source": "data/zeroshot/l70m16w_gpu5/zeroshot_revp_l70m16w_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "facebook/opt-6.7b",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.5,
+      "scope": "nm2:4",
+      "source": "data/zeroshot/opt24_gpu4/zeroshot_revp_opt24_n128_b4_defaultbos.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-8B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.5,
+      "scope": "nm2:4",
+      "source": "data/zeroshot/ll24_gpu3/zeroshot_revp_ll24_n256_b4_bos1.csv",
+      "evaluation_subset": "full",
+      "provenance_status": "direct_collected"
+    },
+    {
+      "model": "meta-llama/Llama-3.1-70B",
+      "precision": "INT8-w8a8",
+      "sparsity": 0.5,
+      "scope": "nm2:4",
+      "source": "data/zeroshot/l70nm24_gpu6/zeroshot_revp_l70nm24_n128_b16_nobos_lim500.csv",
+      "evaluation_subset": "500",
+      "provenance_status": "direct_collected"
+    }
+  ]
+}

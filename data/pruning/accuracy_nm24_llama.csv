@@ -1,0 +1,4 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.50,-,sum,nm2:4,c4,22.263702
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.50,-,sum,nm2:4,ptb,23.682632
+meta-llama/Llama-3.1-8B,INT8-w8a8,0.50,-,sum,nm2:4,wikitext2,15.943973

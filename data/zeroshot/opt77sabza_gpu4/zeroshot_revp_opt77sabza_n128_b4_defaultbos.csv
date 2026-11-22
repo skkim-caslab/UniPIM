@@ -1,0 +1,7 @@
+model,precision,sparsity,scope,task,acc,acc_norm,nsamples
+facebook/opt-6.7b,INT8-w8a8,0.10,set10,boolq,0.6370030581039755,,full
+facebook/opt-6.7b,INT8-w8a8,0.10,set10,piqa,0.7247007616974973,0.7290533188248096,full
+facebook/opt-6.7b,INT8-w8a8,0.10,set10,arc_easy,0.5951178451178452,0.5286195286195287,full
+facebook/opt-6.7b,INT8-w8a8,0.10,set10,arc_challenge,0.26621160409556316,0.30887372013651876,full
+facebook/opt-6.7b,INT8-w8a8,0.10,set10,hellaswag,0.4433379804819757,0.5852419836685919,full
+facebook/opt-6.7b,INT8-w8a8,0.10,set10,winogrande,0.5935280189423836,,full

@@ -1,0 +1,3 @@
+model,precision,sparsity,group_bytes,agg,scope,dataset,ppl,machine,transformers
+meta-llama/Llama-3.1-8B,INT8-w8a8,0,32,sum,row,c4,9.677181,gpu6,5.14.1
+meta-llama/Llama-3.1-8B,INT8-w8a8,0,32,sum,row,c4,9.677630,gpu2,4.57.3

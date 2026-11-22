@@ -1,0 +1,6 @@
+model,source,policy,retention,prompt_len,cont_len,nsamples,G,live_frac,read_frac,ppl,ppl_first32,survivor_frac,seconds
+meta-llama/Llama-3.1-8B,pg19_llama31_L2048.npy,full,1.0000,1792,256,64,32,1.0000,1.0000,8.012164,7.882922,,334
+meta-llama/Llama-3.1-8B,pg19_llama31_L2048.npy,questsink,0.5000,1792,256,64,32,1.0000,0.4999,8.052284,7.914175,,393
+meta-llama/Llama-3.1-8B,pg19_llama31_L2048.npy,questsink,0.2500,1792,256,64,32,1.0000,0.2499,8.187955,8.046746,,393
+meta-llama/Llama-3.1-8B,pg19_llama31_L2048.npy,questsink,0.5000,1792,256,64,1,1.0000,0.5000,8.018811,7.891627,,564
+meta-llama/Llama-3.1-8B,pg19_llama31_L2048.npy,questsink,0.2500,1792,256,64,1,1.0000,0.2500,8.046803,7.921289,,564
