@@ -77,7 +77,7 @@ Details: [`data/README.md`](data/README.md), [`src/pruning/README.md`](src/pruni
 - Simulator: PyTorch (CPU is enough) and `scalesim==2.0.2`
 - Pruning and accuracy (GPU): PyTorch with CUDA, Transformers 4.55–4.57, Datasets, Accelerate, `lm_eval==0.4.12`, safetensors
 - Synthesis: Yosys and OpenSTA on `PATH` (or set `YOSYS=` / `STA=`); the ASAP7 library is in `src/verilog/libs/`
-- Tool versions behind the released reports: Yosys 0.53 (array reports) and Yosys 0.9 (16-byte array and UniPIM control modules) with OpenSTA 2.7.0 (`data/synthesis/int8/`, see [`src/verilog/README.md`](src/verilog/README.md)); Yosys 0.9, OpenSTA 2.0.17 and Icarus Verilog 11 (block-size flow, `src/verilog/granularity/`)
+- Tool versions behind the released reports: Yosys 0.53 with OpenSTA 2.7.0 (`data/synthesis/int8/`, see [`src/verilog/README.md`](src/verilog/README.md)); Yosys 0.9, OpenSTA 2.0.17 and Icarus Verilog 11 (block-size flow, `src/verilog/granularity/`)
 
 ### Setup
 
@@ -94,7 +94,7 @@ build it from source inside the container (see the [OpenSTA README](https://gith
 and put `sta` on `PATH`.
 To match the released int8 reports, build Yosys 0.53 from source
 (`git clone -b yosys-0.53 https://github.com/YosysHQ/yosys && cd yosys && make -j && make install`)
-and run with `YOSYS=/usr/local/bin/yosys YOSYS09=/usr/bin/yosys`.
+and run with `YOSYS=/usr/local/bin/yosys`.
 
 For artifact evaluation, [`ae/`](ae/README.md) provides a Docker image with all of these tools
 built in and one script that regenerates Table III, Fig. 11(b) and Fig. 12(a-c) from the RTL and
@@ -138,12 +138,11 @@ python3 make_all.py            # or one entry, e.g. python3 make_all.py figure12
 Synthesizes the UniPIM modules and the baseline engines with Yosys and analyzes them with OpenSTA
 (ASAP7, 940 MHz constraint). The reports in `data/synthesis/int8/` are read by Table III, the
 energy model of Fig. 12 and the simulator's per-operation timing. The released reports come from
-Yosys 0.53 (dense, CSR, COO and 32-byte UniPIM arrays) and Yosys 0.9 (16-byte array and UniPIM
-control modules); `run_all.sh` uses `YOSYS` and `YOSYS09` for them.
+Yosys 0.53 and OpenSTA 2.7.0.
 
 ```bash
 cd $UNIPIM_HOME/src/verilog
-bash run_all.sh                # or: YOSYS=/path/to/yosys-0.53 YOSYS09=/path/to/yosys-0.9 STA=/path/to/sta bash run_all.sh
+bash run_all.sh                # or: YOSYS=/path/to/yosys-0.53 STA=/path/to/sta bash run_all.sh
 ```
 
 Runtime: a few minutes. The block-size slice of Fig. 10(e) has its own flow

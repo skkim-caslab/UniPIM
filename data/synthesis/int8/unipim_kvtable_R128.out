@@ -3,59 +3,61 @@
 
 === unipim_kvtable ===
 
-   Number of wires:               8220
-   Number of wire bits:           9624
+   Number of wires:               8971
+   Number of wire bits:           9719
    Number of public wires:          17
    Number of public wire bits:     108
+   Number of ports:                 14
+   Number of port bits:             63
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:               9555
+   Number of cells:               9643
      A2O1A1Ixp33_ASAP7_75t_SRAM    641
-     AND2x2_ASAP7_75t_SRAM         135
-     AND3x1_ASAP7_75t_SRAM          11
-     AND4x1_ASAP7_75t_SRAM          46
-     AND5x1_ASAP7_75t_SRAM           2
-     AO21x1_ASAP7_75t_SRAM        1087
+     AND2x2_ASAP7_75t_SRAM           6
+     AND3x1_ASAP7_75t_SRAM           7
+     AND4x1_ASAP7_75t_SRAM          42
+     AND5x1_ASAP7_75t_SRAM           3
+     AO21x1_ASAP7_75t_SRAM        1113
      AO22x1_ASAP7_75t_SRAM           1
-     AOI211xp5_ASAP7_75t_SRAM      129
-     AOI21xp33_ASAP7_75t_SRAM      273
-     AOI221xp5_ASAP7_75t_SRAM        2
-     AOI22xp33_ASAP7_75t_SRAM        3
-     AOI311xp33_ASAP7_75t_SRAM       1
-     AOI31xp33_ASAP7_75t_SRAM        3
+     AOI211xp5_ASAP7_75t_SRAM      132
+     AOI21xp33_ASAP7_75t_SRAM      145
+     AOI221xp5_ASAP7_75t_SRAM        5
+     AOI22xp33_ASAP7_75t_SRAM        7
+     AOI31xp33_ASAP7_75t_SRAM        2
      DFFASRHQNx1_ASAP7_75t_SRAM   1603
      HB1xp67_ASAP7_75t_SRAM          1
-     INVx1_ASAP7_75t_SRAM           68
-     MAJIxp5_ASAP7_75t_SRAM          5
-     NAND2xp33_ASAP7_75t_SRAM     1216
-     NAND3xp33_ASAP7_75t_SRAM       51
-     NAND4xp25_ASAP7_75t_SRAM       91
-     NAND5xp2_ASAP7_75t_SRAM        36
-     NOR2xp33_ASAP7_75t_SRAM       992
-     NOR3xp33_ASAP7_75t_SRAM       230
-     NOR4xp25_ASAP7_75t_SRAM       282
-     NOR5xp2_ASAP7_75t_SRAM         99
+     INVx1_ASAP7_75t_SRAM          100
+     MAJIxp5_ASAP7_75t_SRAM          4
+     MAJx2_ASAP7_75t_SRAM            1
+     NAND2xp33_ASAP7_75t_SRAM     1236
+     NAND3xp33_ASAP7_75t_SRAM       49
+     NAND4xp25_ASAP7_75t_SRAM      103
+     NAND5xp2_ASAP7_75t_SRAM        35
+     NOR2xp33_ASAP7_75t_SRAM       979
+     NOR3xp33_ASAP7_75t_SRAM       171
+     NOR4xp25_ASAP7_75t_SRAM       329
+     NOR5xp2_ASAP7_75t_SRAM         66
      O2A1O1Ixp33_ASAP7_75t_SRAM      1
-     OA21x2_ASAP7_75t_SRAM           3
-     OA222x2_ASAP7_75t_SRAM         46
-     OA22x2_ASAP7_75t_SRAM           9
-     OA33x2_ASAP7_75t_SRAM           4
-     OAI211xp5_ASAP7_75t_SRAM       12
-     OAI21xp33_ASAP7_75t_SRAM      162
-     OAI221xp5_ASAP7_75t_SRAM       82
-     OAI222xp33_ASAP7_75t_SRAM     387
-     OAI22xp33_ASAP7_75t_SRAM     1282
-     OAI31xp33_ASAP7_75t_SRAM        3
-     OAI321xp33_ASAP7_75t_SRAM       2
-     OAI32xp33_ASAP7_75t_SRAM      205
-     OAI33xp33_ASAP7_75t_SRAM       18
-     OR2x2_ASAP7_75t_SRAM          113
-     OR3x1_ASAP7_75t_SRAM          100
-     OR4x1_ASAP7_75t_SRAM           79
-     OR5x1_ASAP7_75t_SRAM           26
-     XNOR2xp5_ASAP7_75t_SRAM         9
-     XOR2xp5_ASAP7_75t_SRAM          4
+     OA21x2_ASAP7_75t_SRAM           4
+     OA222x2_ASAP7_75t_SRAM         18
+     OA22x2_ASAP7_75t_SRAM           5
+     OA33x2_ASAP7_75t_SRAM           1
+     OAI21xp33_ASAP7_75t_SRAM      287
+     OAI221xp5_ASAP7_75t_SRAM       63
+     OAI222xp33_ASAP7_75t_SRAM     307
+     OAI22xp33_ASAP7_75t_SRAM     1517
+     OAI31xp33_ASAP7_75t_SRAM        1
+     OAI321xp33_ASAP7_75t_SRAM       3
+     OAI32xp33_ASAP7_75t_SRAM      192
+     OAI33xp33_ASAP7_75t_SRAM       12
+     OR2x2_ASAP7_75t_SRAM          221
+     OR3x1_ASAP7_75t_SRAM           86
+     OR4x1_ASAP7_75t_SRAM           99
+     OR5x1_ASAP7_75t_SRAM           31
+     XNOR2xp5_ASAP7_75t_SRAM         8
+     XOR2xp5_ASAP7_75t_SRAM          6
 
-   Chip area for module '\unipim_kvtable': 1262.977920
+   Chip area for module '\unipim_kvtable': 1261.899000
+     of which used for sequential elements: 607.665240 (48.15%)
 

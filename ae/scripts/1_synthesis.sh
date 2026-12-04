@@ -8,10 +8,9 @@ source "$(dirname "$0")/common.sh"
 need_work
 
 command -v "$YOSYS" >/dev/null || { echo "yosys not found (set YOSYS=)"; exit 1; }
-command -v "$YOSYS09" >/dev/null || { echo "yosys 0.9 not found (set YOSYS09=)"; exit 1; }
 command -v "$STA"   >/dev/null || { echo "OpenSTA not found (set STA=)"; exit 1; }
 
-say "synthesis: $("$YOSYS" -V) / $("$YOSYS09" -V)"
+say "synthesis: $("$YOSYS" -V)"
 start=$(date +%s)
 (cd "$WORK/src/verilog" && bash run_all.sh) > "$LOGS/synthesis.log" 2>&1 || {
     echo "synthesis failed; see $LOGS/synthesis.log"; tail -20 "$LOGS/synthesis.log"; exit 1; }

@@ -1,8 +1,7 @@
 # UniPIM artifact evaluation image (HPCA 2027).
 #
 # Contents: the tool versions behind the released results.
-#   - Yosys 0.53+101 (git 0b19f628e)      DensePIM / CSR / COO / UniPIM 32 B array reports
-#   - Yosys 0.9 (Ubuntu 22.04 package)     16 B array and UniPIM control-module reports
+#   - Yosys 0.53+101 (git 0b19f628e)      synthesis of every released report
 #   - OpenSTA 2.7.0  (git ffabd65e39f0)   static timing / power of the synthesized netlists
 #   - Python 3.10 with CPU PyTorch, ScaleSim 2.0.2, NumPy, pandas, Matplotlib
 #
@@ -59,7 +58,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         ca-certificates git rsync bc make vim less \
         libtcl8.6 tcl libreadline8 libffi8 zlib1g libgomp1 \
         python3 python3-pip python-is-python3 fonts-dejavu-core \
-        yosys \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=eda /usr/local/bin/ /usr/local/bin/
@@ -72,7 +70,6 @@ RUN pip3 install --no-cache-dir \
 
 ENV UNIPIM_HOME=/workspace/UniPIM \
     YOSYS=/usr/local/bin/yosys \
-    YOSYS09=/usr/bin/yosys \
     STA=/usr/local/bin/sta \
     MPLBACKEND=Agg
 WORKDIR /workspace/UniPIM

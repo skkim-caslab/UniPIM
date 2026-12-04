@@ -1,116 +1,120 @@
 
 14. Printing statistics.
 
-=== $paramod\dense_pe16\PE_ELEMENTS=32\DATA_WIDTH=8 ===
+=== $paramod$12fa9b9545b7257bccd2d801d4000a2f86ef36d6\dense_pe16 ===
 
-   Number of wires:              15326
-   Number of wire bits:          16726
+   Number of wires:              14618
+   Number of wire bits:          15701
    Number of public wires:          44
    Number of public wire bits:    1127
+   Number of ports:                 10
+   Number of port bits:            838
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:              15921
-     A2O1A1Ixp33_ASAP7_75t_SRAM     39
-     A2O1A1O1Ixp25_ASAP7_75t_SRAM     36
-     AND2x2_ASAP7_75t_SRAM         448
-     AND3x1_ASAP7_75t_SRAM         142
-     AND4x1_ASAP7_75t_SRAM          27
-     AND5x1_ASAP7_75t_SRAM           4
-     AO211x2_ASAP7_75t_SRAM          7
-     AO21x1_ASAP7_75t_SRAM         311
-     AO221x1_ASAP7_75t_SRAM          1
-     AO22x1_ASAP7_75t_SRAM          38
-     AO32x1_ASAP7_75t_SRAM           4
-     AOI211xp5_ASAP7_75t_SRAM       26
-     AOI21xp33_ASAP7_75t_SRAM      597
-     AOI221xp5_ASAP7_75t_SRAM        9
-     AOI22xp33_ASAP7_75t_SRAM      225
+   Number of cells:              14896
+     A2O1A1Ixp33_ASAP7_75t_SRAM     43
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM     13
+     AND2x2_ASAP7_75t_SRAM         438
+     AND3x1_ASAP7_75t_SRAM         234
+     AND4x1_ASAP7_75t_SRAM          15
+     AND5x1_ASAP7_75t_SRAM           9
+     AO211x2_ASAP7_75t_SRAM          2
+     AO21x1_ASAP7_75t_SRAM         348
+     AO221x1_ASAP7_75t_SRAM          2
+     AO22x1_ASAP7_75t_SRAM          33
+     AO32x1_ASAP7_75t_SRAM           3
+     AOI211xp5_ASAP7_75t_SRAM       34
+     AOI21xp33_ASAP7_75t_SRAM      557
+     AOI221xp5_ASAP7_75t_SRAM        3
+     AOI22xp33_ASAP7_75t_SRAM      211
      AOI311xp33_ASAP7_75t_SRAM       1
-     AOI31xp33_ASAP7_75t_SRAM       65
-     AOI321xp33_ASAP7_75t_SRAM       1
-     AOI32xp33_ASAP7_75t_SRAM       11
+     AOI31xp33_ASAP7_75t_SRAM       62
+     AOI32xp33_ASAP7_75t_SRAM        2
+     AOI33xp33_ASAP7_75t_SRAM       15
      DFFASRHQNx1_ASAP7_75t_SRAM    321
-     INVx1_ASAP7_75t_SRAM         1344
-     MAJIxp5_ASAP7_75t_SRAM        933
-     MAJx2_ASAP7_75t_SRAM          287
-     NAND2xp33_ASAP7_75t_SRAM     2076
-     NAND3xp33_ASAP7_75t_SRAM      447
-     NAND4xp25_ASAP7_75t_SRAM      113
-     NAND5xp2_ASAP7_75t_SRAM        12
-     NOR2xp33_ASAP7_75t_SRAM      1432
-     NOR3xp33_ASAP7_75t_SRAM       227
-     NOR4xp25_ASAP7_75t_SRAM        47
-     NOR5xp2_ASAP7_75t_SRAM          9
-     O2A1O1Ixp33_ASAP7_75t_SRAM     92
-     OA211x2_ASAP7_75t_SRAM         29
-     OA21x2_ASAP7_75t_SRAM         213
-     OA22x2_ASAP7_75t_SRAM           3
-     OA31x2_ASAP7_75t_SRAM           2
-     OA33x2_ASAP7_75t_SRAM           1
-     OAI211xp5_ASAP7_75t_SRAM      157
-     OAI21xp33_ASAP7_75t_SRAM      826
-     OAI221xp5_ASAP7_75t_SRAM       11
-     OAI22xp33_ASAP7_75t_SRAM       44
-     OAI311xp33_ASAP7_75t_SRAM      14
-     OAI31xp33_ASAP7_75t_SRAM       46
-     OAI32xp33_ASAP7_75t_SRAM       49
-     OAI33xp33_ASAP7_75t_SRAM        2
-     OR2x2_ASAP7_75t_SRAM          117
-     OR3x1_ASAP7_75t_SRAM          116
-     OR4x1_ASAP7_75t_SRAM            2
-     OR5x1_ASAP7_75t_SRAM            6
-     XNOR2xp5_ASAP7_75t_SRAM      3379
-     XOR2xp5_ASAP7_75t_SRAM       1572
+     INVx1_ASAP7_75t_SRAM         1238
+     MAJIxp5_ASAP7_75t_SRAM        961
+     MAJx2_ASAP7_75t_SRAM          308
+     NAND2xp33_ASAP7_75t_SRAM     1956
+     NAND3xp33_ASAP7_75t_SRAM      441
+     NAND4xp25_ASAP7_75t_SRAM      149
+     NAND5xp2_ASAP7_75t_SRAM        10
+     NOR2xp33_ASAP7_75t_SRAM      1183
+     NOR3xp33_ASAP7_75t_SRAM       232
+     NOR4xp25_ASAP7_75t_SRAM        45
+     NOR5xp2_ASAP7_75t_SRAM         15
+     O2A1O1Ixp33_ASAP7_75t_SRAM     54
+     OA211x2_ASAP7_75t_SRAM         96
+     OA21x2_ASAP7_75t_SRAM         198
+     OAI211xp5_ASAP7_75t_SRAM       75
+     OAI21xp33_ASAP7_75t_SRAM      626
+     OAI221xp5_ASAP7_75t_SRAM        2
+     OAI22xp33_ASAP7_75t_SRAM       55
+     OAI311xp33_ASAP7_75t_SRAM       1
+     OAI31xp33_ASAP7_75t_SRAM       49
+     OAI32xp33_ASAP7_75t_SRAM        2
+     OR2x2_ASAP7_75t_SRAM          149
+     OR3x1_ASAP7_75t_SRAM           68
+     OR4x1_ASAP7_75t_SRAM           28
+     OR5x1_ASAP7_75t_SRAM            5
+     XNOR2xp5_ASAP7_75t_SRAM      3411
+     XOR2xp5_ASAP7_75t_SRAM       1193
 
-   Chip area for module '$paramod\dense_pe16\PE_ELEMENTS=32\DATA_WIDTH=8': 1548.804240
+   Chip area for module '$paramod$12fa9b9545b7257bccd2d801d4000a2f86ef36d6\dense_pe16': 1463.015520
+     of which used for sequential elements: 121.684680 (8.32%)
 
 === bitmap_ffo16 ===
 
-   Number of wires:                858
-   Number of wire bits:           1154
-   Number of public wires:           6
-   Number of public wire bits:     302
+   Number of wires:                612
+   Number of wire bits:            939
+   Number of public wires:           7
+   Number of public wire bits:     334
+   Number of ports:                  5
+   Number of port bits:            270
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                863
-     A2O1A1Ixp33_ASAP7_75t_SRAM     85
-     A2O1A1O1Ixp25_ASAP7_75t_SRAM     12
-     AND2x2_ASAP7_75t_SRAM          28
-     AND3x1_ASAP7_75t_SRAM           2
-     AO21x1_ASAP7_75t_SRAM          12
-     AO32x1_ASAP7_75t_SRAM           1
-     AOI211xp5_ASAP7_75t_SRAM       46
-     AOI21xp33_ASAP7_75t_SRAM       54
-     AOI221xp5_ASAP7_75t_SRAM       12
-     AOI22xp33_ASAP7_75t_SRAM        1
-     AOI311xp33_ASAP7_75t_SRAM       5
-     AOI31xp33_ASAP7_75t_SRAM        8
-     INVx1_ASAP7_75t_SRAM           90
-     MAJIxp5_ASAP7_75t_SRAM          1
-     NAND2xp33_ASAP7_75t_SRAM       73
-     NAND3xp33_ASAP7_75t_SRAM       17
-     NAND4xp25_ASAP7_75t_SRAM        6
+   Number of cells:                616
+     A2O1A1Ixp33_ASAP7_75t_SRAM     22
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM      5
+     AND2x2_ASAP7_75t_SRAM           7
+     AND3x1_ASAP7_75t_SRAM           8
+     AND4x1_ASAP7_75t_SRAM           1
+     AO21x1_ASAP7_75t_SRAM          40
+     AO221x1_ASAP7_75t_SRAM          2
+     AO222x2_ASAP7_75t_SRAM         16
+     AO22x1_ASAP7_75t_SRAM          32
+     AO32x1_ASAP7_75t_SRAM           2
+     AOI211xp5_ASAP7_75t_SRAM        9
+     AOI21xp33_ASAP7_75t_SRAM       25
+     AOI221xp5_ASAP7_75t_SRAM       88
+     AOI222xp33_ASAP7_75t_SRAM      12
+     AOI22xp33_ASAP7_75t_SRAM       88
+     AOI311xp33_ASAP7_75t_SRAM       1
+     AOI31xp33_ASAP7_75t_SRAM       15
+     AOI32xp33_ASAP7_75t_SRAM        1
+     INVx1_ASAP7_75t_SRAM           50
+     MAJIxp5_ASAP7_75t_SRAM          3
+     NAND2xp33_ASAP7_75t_SRAM       47
+     NAND3xp33_ASAP7_75t_SRAM       21
+     NAND4xp25_ASAP7_75t_SRAM        5
      NAND5xp2_ASAP7_75t_SRAM         1
-     NOR2xp33_ASAP7_75t_SRAM        96
-     NOR3xp33_ASAP7_75t_SRAM        21
-     NOR4xp25_ASAP7_75t_SRAM         3
-     NOR5xp2_ASAP7_75t_SRAM          1
-     O2A1O1Ixp33_ASAP7_75t_SRAM     39
-     OA211x2_ASAP7_75t_SRAM         23
-     OA21x2_ASAP7_75t_SRAM          29
-     OAI211xp5_ASAP7_75t_SRAM       52
-     OAI21xp33_ASAP7_75t_SRAM       93
-     OAI221xp5_ASAP7_75t_SRAM        1
-     OAI311xp33_ASAP7_75t_SRAM       2
-     OAI31xp33_ASAP7_75t_SRAM        5
-     OR2x2_ASAP7_75t_SRAM           33
-     OR3x1_ASAP7_75t_SRAM            5
-     OR4x1_ASAP7_75t_SRAM            3
-     XNOR2xp5_ASAP7_75t_SRAM         3
+     NOR2xp33_ASAP7_75t_SRAM        37
+     NOR3xp33_ASAP7_75t_SRAM         7
+     NOR4xp25_ASAP7_75t_SRAM         2
+     O2A1O1Ixp33_ASAP7_75t_SRAM     11
+     OA211x2_ASAP7_75t_SRAM          1
+     OA21x2_ASAP7_75t_SRAM           8
+     OAI211xp5_ASAP7_75t_SRAM       10
+     OAI21xp33_ASAP7_75t_SRAM       19
+     OAI22xp33_ASAP7_75t_SRAM        4
+     OAI31xp33_ASAP7_75t_SRAM        7
+     OR2x2_ASAP7_75t_SRAM            7
+     XNOR2xp5_ASAP7_75t_SRAM         2
 
-   Chip area for module '\bitmap_ffo16': 66.091140
+   Chip area for module '\bitmap_ffo16': 53.712720
+     of which used for sequential elements: 0.000000 (0.00%)
 
 === dense_stackpim16_spmv_8bank ===
 
@@ -118,97 +122,111 @@
    Number of wire bits:           7054
    Number of public wires:          15
    Number of public wire bits:    7052
+   Number of ports:                 14
+   Number of port bits:           7044
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
    Number of cells:                 19
-     $paramod\dense_pe16\PE_ELEMENTS=32\DATA_WIDTH=8      8
+     $paramod$12fa9b9545b7257bccd2d801d4000a2f86ef36d6\dense_pe16      8
      NAND4xp25_ASAP7_75t_SRAM        2
      NOR2xp33_ASAP7_75t_SRAM         1
      bitmap_ffo16                    8
 
    Area for cell type \bitmap_ffo16 is unknown!
-   Area for cell type $paramod\dense_pe16\PE_ELEMENTS=32\DATA_WIDTH=8 is unknown!
+   Area for cell type $paramod$12fa9b9545b7257bccd2d801d4000a2f86ef36d6\dense_pe16 is unknown!
 
    Chip area for module '\dense_stackpim16_spmv_8bank': 0.233280
+     of which used for sequential elements: 0.000000 (0.00%)
 
 === design hierarchy ===
 
    dense_stackpim16_spmv_8bank       1
-     $paramod\dense_pe16\PE_ELEMENTS=32\DATA_WIDTH=8      8
+     $paramod$12fa9b9545b7257bccd2d801d4000a2f86ef36d6\dense_pe16      8
      bitmap_ffo16                    8
 
-   Number of wires:             129489
-   Number of wire bits:         150094
-   Number of public wires:         415
-   Number of public wire bits:   18484
+   Number of wires:             121857
+   Number of wire bits:         140174
+   Number of public wires:         423
+   Number of public wire bits:   18740
+   Number of ports:                134
+   Number of port bits:          15908
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:             134275
-     A2O1A1Ixp33_ASAP7_75t_SRAM    992
-     A2O1A1O1Ixp25_ASAP7_75t_SRAM    384
-     AND2x2_ASAP7_75t_SRAM        3808
-     AND3x1_ASAP7_75t_SRAM        1152
-     AND4x1_ASAP7_75t_SRAM         216
-     AND5x1_ASAP7_75t_SRAM          32
-     AO211x2_ASAP7_75t_SRAM         56
-     AO21x1_ASAP7_75t_SRAM        2584
-     AO221x1_ASAP7_75t_SRAM          8
-     AO22x1_ASAP7_75t_SRAM         304
+   Number of cells:             124099
+     A2O1A1Ixp33_ASAP7_75t_SRAM    520
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM    144
+     AND2x2_ASAP7_75t_SRAM        3560
+     AND3x1_ASAP7_75t_SRAM        1936
+     AND4x1_ASAP7_75t_SRAM         128
+     AND5x1_ASAP7_75t_SRAM          72
+     AO211x2_ASAP7_75t_SRAM         16
+     AO21x1_ASAP7_75t_SRAM        3104
+     AO221x1_ASAP7_75t_SRAM         32
+     AO222x2_ASAP7_75t_SRAM        128
+     AO22x1_ASAP7_75t_SRAM         520
      AO32x1_ASAP7_75t_SRAM          40
-     AOI211xp5_ASAP7_75t_SRAM      576
-     AOI21xp33_ASAP7_75t_SRAM     5208
-     AOI221xp5_ASAP7_75t_SRAM      168
-     AOI22xp33_ASAP7_75t_SRAM     1808
-     AOI311xp33_ASAP7_75t_SRAM      48
-     AOI31xp33_ASAP7_75t_SRAM      584
-     AOI321xp33_ASAP7_75t_SRAM       8
-     AOI32xp33_ASAP7_75t_SRAM       88
+     AOI211xp5_ASAP7_75t_SRAM      344
+     AOI21xp33_ASAP7_75t_SRAM     4656
+     AOI221xp5_ASAP7_75t_SRAM      728
+     AOI222xp33_ASAP7_75t_SRAM      96
+     AOI22xp33_ASAP7_75t_SRAM     2392
+     AOI311xp33_ASAP7_75t_SRAM      16
+     AOI31xp33_ASAP7_75t_SRAM      616
+     AOI32xp33_ASAP7_75t_SRAM       24
+     AOI33xp33_ASAP7_75t_SRAM      120
      DFFASRHQNx1_ASAP7_75t_SRAM   2568
-     INVx1_ASAP7_75t_SRAM        11472
-     MAJIxp5_ASAP7_75t_SRAM       7472
-     MAJx2_ASAP7_75t_SRAM         2296
-     NAND2xp33_ASAP7_75t_SRAM    17192
-     NAND3xp33_ASAP7_75t_SRAM     3712
-     NAND4xp25_ASAP7_75t_SRAM      954
-     NAND5xp2_ASAP7_75t_SRAM       104
-     NOR2xp33_ASAP7_75t_SRAM     12225
-     NOR3xp33_ASAP7_75t_SRAM      1984
-     NOR4xp25_ASAP7_75t_SRAM       400
-     NOR5xp2_ASAP7_75t_SRAM         80
-     O2A1O1Ixp33_ASAP7_75t_SRAM   1048
-     OA211x2_ASAP7_75t_SRAM        416
-     OA21x2_ASAP7_75t_SRAM        1936
-     OA22x2_ASAP7_75t_SRAM          24
-     OA31x2_ASAP7_75t_SRAM          16
-     OA33x2_ASAP7_75t_SRAM           8
-     OAI211xp5_ASAP7_75t_SRAM     1672
-     OAI21xp33_ASAP7_75t_SRAM     7352
-     OAI221xp5_ASAP7_75t_SRAM       96
-     OAI22xp33_ASAP7_75t_SRAM      352
-     OAI311xp33_ASAP7_75t_SRAM     128
-     OAI31xp33_ASAP7_75t_SRAM      408
-     OAI32xp33_ASAP7_75t_SRAM      392
-     OAI33xp33_ASAP7_75t_SRAM       16
-     OR2x2_ASAP7_75t_SRAM         1200
-     OR3x1_ASAP7_75t_SRAM          968
-     OR4x1_ASAP7_75t_SRAM           40
-     OR5x1_ASAP7_75t_SRAM           48
-     XNOR2xp5_ASAP7_75t_SRAM     27056
-     XOR2xp5_ASAP7_75t_SRAM      12576
+     INVx1_ASAP7_75t_SRAM        10304
+     MAJIxp5_ASAP7_75t_SRAM       7712
+     MAJx2_ASAP7_75t_SRAM         2464
+     NAND2xp33_ASAP7_75t_SRAM    16024
+     NAND3xp33_ASAP7_75t_SRAM     3696
+     NAND4xp25_ASAP7_75t_SRAM     1234
+     NAND5xp2_ASAP7_75t_SRAM        88
+     NOR2xp33_ASAP7_75t_SRAM      9761
+     NOR3xp33_ASAP7_75t_SRAM      1912
+     NOR4xp25_ASAP7_75t_SRAM       376
+     NOR5xp2_ASAP7_75t_SRAM        120
+     O2A1O1Ixp33_ASAP7_75t_SRAM    520
+     OA211x2_ASAP7_75t_SRAM        776
+     OA21x2_ASAP7_75t_SRAM        1648
+     OAI211xp5_ASAP7_75t_SRAM      680
+     OAI21xp33_ASAP7_75t_SRAM     5160
+     OAI221xp5_ASAP7_75t_SRAM       16
+     OAI22xp33_ASAP7_75t_SRAM      472
+     OAI311xp33_ASAP7_75t_SRAM       8
+     OAI31xp33_ASAP7_75t_SRAM      448
+     OAI32xp33_ASAP7_75t_SRAM       16
+     OR2x2_ASAP7_75t_SRAM         1248
+     OR3x1_ASAP7_75t_SRAM          544
+     OR4x1_ASAP7_75t_SRAM          224
+     OR5x1_ASAP7_75t_SRAM           40
+     XNOR2xp5_ASAP7_75t_SRAM     27304
+     XOR2xp5_ASAP7_75t_SRAM       9544
 
-   Chip area for top module '\dense_stackpim16_spmv_8bank': 12919.396320
+   Chip area for top module '\dense_stackpim16_spmv_8bank': 12134.059200
+     of which used for sequential elements: 973.477440 (8.02%)
 
-OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+OpenSTA 2.7.0 ffabd65e39 Copyright (c) 2025, Parallax Software, Inc.
 License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
 
 This is free software, and you are free to change and redistribute it
 under certain conditions; type `show_copying' for details. 
 This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
-Startpoint: bank_gen[0].pe/_30914_
+Warning: ../libs/asap7.lib line 903553, timing group from output port.
+Warning: ../libs/asap7.lib line 903586, timing group from output port.
+Warning: ../libs/asap7.lib line 903619, timing group from output port.
+Warning: ../libs/asap7.lib line 903652, timing group from output port.
+Warning: ../libs/asap7.lib line 903685, timing group from output port.
+Warning: ../libs/asap7.lib line 903718, timing group from output port.
+Warning: ../libs/asap7.lib line 903751, timing group from output port.
+Warning: ../libs/asap7.lib line 905147, timing group from output port.
+Warning: ../libs/asap7.lib line 905180, timing group from output port.
+Warning: ../libs/asap7.lib line 905213, timing group from output port.
+Startpoint: bank_gen[0].pe/_29181_
             (rising edge-triggered flip-flop clocked by clk)
-Endpoint: bank_gen[0].pe/_31041_
+Endpoint: bank_gen[0].pe/_29388_
           (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
@@ -217,64 +235,60 @@ Path Type: max
 ---------------------------------------------------------
    0.00    0.00   clock clk (rise edge)
    0.00    0.00   clock network delay (ideal)
-   0.00    0.00 ^ bank_gen[0].pe/_30914_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
-  75.80   75.80 v bank_gen[0].pe/_30914_/QN (DFFASRHQNx1_ASAP7_75t_SRAM)
-  48.43  124.23 ^ bank_gen[0].pe/_22865_/Y (NOR2xp33_ASAP7_75t_SRAM)
-  46.86  171.09 v bank_gen[0].pe/_22999_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  29.66  200.75 ^ bank_gen[0].pe/_23216_/Y (OAI21xp33_ASAP7_75t_SRAM)
-  34.73  235.48 ^ bank_gen[0].pe/_23507_/Y (AND2x2_ASAP7_75t_SRAM)
-  27.73  263.21 ^ bank_gen[0].pe/_23975_/Y (OA21x2_ASAP7_75t_SRAM)
-  25.34  288.55 ^ bank_gen[0].pe/_23979_/Y (AO21x1_ASAP7_75t_SRAM)
-  35.38  323.93 v bank_gen[0].pe/_25021_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  38.66  362.60 ^ bank_gen[0].pe/_25658_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
-  39.60  402.20 v bank_gen[0].pe/_26268_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
-  38.82  441.01 ^ bank_gen[0].pe/_27481_/Y (NOR2xp33_ASAP7_75t_SRAM)
-  42.77  483.79 v bank_gen[0].pe/_27486_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
-  46.80  530.59 ^ bank_gen[0].pe/_28024_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  45.50  576.09 v bank_gen[0].pe/_28487_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  43.03  619.12 ^ bank_gen[0].pe/_29231_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  35.46  654.58 v bank_gen[0].pe/_29235_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  44.24  698.83 ^ bank_gen[0].pe/_29424_/Y (OAI21xp33_ASAP7_75t_SRAM)
-  50.37  749.19 v bank_gen[0].pe/_29485_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  43.93  793.12 ^ bank_gen[0].pe/_29600_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  41.16  834.28 v bank_gen[0].pe/_29604_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  36.38  870.67 ^ bank_gen[0].pe/_29714_/Y (MAJIxp5_ASAP7_75t_SRAM)
-  40.58  911.25 v bank_gen[0].pe/_29818_/Y (AOI221xp5_ASAP7_75t_SRAM)
-  37.66  948.91 ^ bank_gen[0].pe/_29823_/Y (OAI31xp33_ASAP7_75t_SRAM)
-  41.04  989.95 v bank_gen[0].pe/_29876_/Y (AOI21xp33_ASAP7_75t_SRAM)
-  52.12 1042.07 v bank_gen[0].pe/_30033_/Y (OA211x2_ASAP7_75t_SRAM)
-  33.13 1075.20 ^ bank_gen[0].pe/_30132_/Y (OAI311xp33_ASAP7_75t_SRAM)
-  42.12 1117.31 v bank_gen[0].pe/_30208_/Y (AOI311xp33_ASAP7_75t_SRAM)
-  47.66 1164.97 v bank_gen[0].pe/_30209_/Y (OR3x1_ASAP7_75t_SRAM)
- 108.39 1273.36 ^ bank_gen[0].pe/_30241_/Y (A2O1A1O1Ixp25_ASAP7_75t_SRAM)
- 122.82 1396.18 v bank_gen[0].pe/_30408_/Y (NAND2xp33_ASAP7_75t_SRAM)
- 105.22 1501.40 ^ bank_gen[0].pe/_30459_/Y (NOR3xp33_ASAP7_75t_SRAM)
-  95.16 1596.56 v bank_gen[0].pe/_30476_/Y (NAND5xp2_ASAP7_75t_SRAM)
-  54.75 1651.31 ^ bank_gen[0].pe/_30482_/Y (NOR4xp25_ASAP7_75t_SRAM)
-  38.46 1689.77 ^ bank_gen[0].pe/_30484_/Y (XNOR2xp5_ASAP7_75t_SRAM)
-   0.00 1689.77 ^ bank_gen[0].pe/_31041_/D (DFFASRHQNx1_ASAP7_75t_SRAM)
-        1689.77   data arrival time
+   0.00    0.00 ^ bank_gen[0].pe/_29181_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
+  75.80   75.80 v bank_gen[0].pe/_29181_/QN (DFFASRHQNx1_ASAP7_75t_SRAM)
+  48.43  124.23 ^ bank_gen[0].pe/_15206_/Y (NOR2xp33_ASAP7_75t_SRAM)
+  52.78  177.01 v bank_gen[0].pe/_15341_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  50.99  228.00 v bank_gen[0].pe/_15554_/Y (MAJx2_ASAP7_75t_SRAM)
+  33.45  261.45 ^ bank_gen[0].pe/_16247_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  41.38  302.82 v bank_gen[0].pe/_16251_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  43.94  346.76 ^ bank_gen[0].pe/_16700_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  45.10  391.86 v bank_gen[0].pe/_17259_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  44.08  435.95 ^ bank_gen[0].pe/_17903_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  47.13  483.08 ^ bank_gen[0].pe/_18491_/Y (MAJx2_ASAP7_75t_SRAM)
+  27.22  510.30 ^ bank_gen[0].pe/_19170_/Y (AND2x2_ASAP7_75t_SRAM)
+  29.08  539.37 ^ bank_gen[0].pe/_19754_/Y (OA21x2_ASAP7_75t_SRAM)
+  29.25  568.62 ^ bank_gen[0].pe/_20252_/Y (OA21x2_ASAP7_75t_SRAM)
+  28.44  597.06 ^ bank_gen[0].pe/_20720_/Y (OA21x2_ASAP7_75t_SRAM)
+  33.52  630.58 v bank_gen[0].pe/_21140_/Y (OAI31xp33_ASAP7_75t_SRAM)
+  46.85  677.43 ^ bank_gen[0].pe/_21475_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  50.73  728.16 ^ bank_gen[0].pe/_21669_/Y (MAJx2_ASAP7_75t_SRAM)
+  31.66  759.82 v bank_gen[0].pe/_21720_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  36.50  796.32 ^ bank_gen[0].pe/_21802_/Y (MAJIxp5_ASAP7_75t_SRAM)
+  40.40  836.73 v bank_gen[0].pe/_21816_/Y (A2O1A1O1Ixp25_ASAP7_75t_SRAM)
+  61.06  897.78 v bank_gen[0].pe/_21839_/Y (OR4x1_ASAP7_75t_SRAM)
+  38.60  936.38 ^ bank_gen[0].pe/_21853_/Y (AOI311xp33_ASAP7_75t_SRAM)
+  52.02  988.40 v bank_gen[0].pe/_21871_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
+  72.87 1061.28 ^ bank_gen[0].pe/_21895_/Y (OAI31xp33_ASAP7_75t_SRAM)
+  94.80 1156.08 ^ bank_gen[0].pe/_22211_/Y (AND3x1_ASAP7_75t_SRAM)
+  78.18 1234.26 v bank_gen[0].pe/_22287_/Y (NAND4xp25_ASAP7_75t_SRAM)
+ 146.11 1380.37 ^ bank_gen[0].pe/_22306_/Y (NOR5xp2_ASAP7_75t_SRAM)
+  93.07 1473.44 v bank_gen[0].pe/_22320_/Y (NAND5xp2_ASAP7_75t_SRAM)
+  35.58 1509.02 ^ bank_gen[0].pe/_22322_/Y (XNOR2xp5_ASAP7_75t_SRAM)
+   0.00 1509.02 ^ bank_gen[0].pe/_29388_/D (DFFASRHQNx1_ASAP7_75t_SRAM)
+        1509.02   data arrival time
 
    1.06    1.06   clock clk (rise edge)
    0.00    1.06   clock network delay (ideal)
    0.00    1.06   clock reconvergence pessimism
-           1.06 ^ bank_gen[0].pe/_31041_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
- -36.75  -35.68   library setup time
-         -35.68   data required time
+           1.06 ^ bank_gen[0].pe/_29388_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
+ -39.03  -37.96   library setup time
+         -37.96   data required time
 ---------------------------------------------------------
-         -35.68   data required time
-        -1689.77   data arrival time
+         -37.96   data required time
+        -1509.02   data arrival time
 ---------------------------------------------------------
-        -1725.45   slack (VIOLATED)
+        -1546.98   slack (VIOLATED)
 
 
 Group                  Internal  Switching    Leakage      Total
-                          Power      Power      Power      Power
+                          Power      Power      Power      Power (Watts)
 ----------------------------------------------------------------
-Sequential             4.81e+02   5.24e+01   4.47e-07   5.34e+02  27.3%
-Combinational          9.56e+02   4.64e+02   5.25e-06   1.42e+03  72.7%
+Sequential             1.75e+00   1.00e-02   8.76e-08   1.76e+00  41.0%
+Combinational          1.16e+00   1.38e+00   1.47e-06   2.54e+00  59.0%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 ----------------------------------------------------------------
-Total                  1.44e+03   5.16e+02   5.70e-06   1.95e+03 100.0%
-                          73.6%      26.4%       0.0%
+Total                  2.90e+00   1.39e+00   1.56e-06   4.29e+00 100.0%
+                          67.6%      32.4%       0.0%

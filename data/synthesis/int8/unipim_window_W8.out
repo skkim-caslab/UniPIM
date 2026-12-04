@@ -3,56 +3,60 @@
 
 === unipim_window ===
 
-   Number of wires:              12263
-   Number of wire bits:          16900
+   Number of wires:              14826
+   Number of wire bits:          17310
    Number of public wires:          12
    Number of public wire bits:    2496
+   Number of ports:                 10
+   Number of port bits:           2432
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:              16461
+   Number of cells:              16871
      A2O1A1Ixp33_ASAP7_75t_SRAM      1
-     A2O1A1O1Ixp25_ASAP7_75t_SRAM      6
-     AND2x2_ASAP7_75t_SRAM           3
-     AND3x1_ASAP7_75t_SRAM           1
-     AND4x1_ASAP7_75t_SRAM           3
-     AND5x1_ASAP7_75t_SRAM           3
-     AO211x2_ASAP7_75t_SRAM          2
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM      4
+     AND2x2_ASAP7_75t_SRAM           8
+     AND3x1_ASAP7_75t_SRAM          12
+     AND4x1_ASAP7_75t_SRAM          10
+     AND5x1_ASAP7_75t_SRAM           6
      AO21x1_ASAP7_75t_SRAM           6
-     AOI211xp5_ASAP7_75t_SRAM        9
-     AOI21xp33_ASAP7_75t_SRAM      818
+     AO221x1_ASAP7_75t_SRAM          1
+     AOI211xp5_ASAP7_75t_SRAM       16
+     AOI21xp33_ASAP7_75t_SRAM       27
      AOI221xp5_ASAP7_75t_SRAM        4
-     AOI22xp33_ASAP7_75t_SRAM        5
-     AOI311xp33_ASAP7_75t_SRAM       8
-     AOI31xp33_ASAP7_75t_SRAM        6
+     AOI22xp33_ASAP7_75t_SRAM        6
+     AOI311xp33_ASAP7_75t_SRAM       6
+     AOI31xp33_ASAP7_75t_SRAM       11
      DFFASRHQNx1_ASAP7_75t_SRAM     35
      DFFHQNx1_ASAP7_75t_SRAM      2144
-     INVx1_ASAP7_75t_SRAM           80
-     NAND2xp33_ASAP7_75t_SRAM     1422
-     NAND3xp33_ASAP7_75t_SRAM       81
-     NAND4xp25_ASAP7_75t_SRAM       16
-     NAND5xp2_ASAP7_75t_SRAM        12
-     NOR2xp33_ASAP7_75t_SRAM      1087
-     NOR3xp33_ASAP7_75t_SRAM        61
-     NOR4xp25_ASAP7_75t_SRAM        28
-     NOR5xp2_ASAP7_75t_SRAM         21
-     O2A1O1Ixp33_ASAP7_75t_SRAM      3
+     INVx1_ASAP7_75t_SRAM          170
+     NAND2xp33_ASAP7_75t_SRAM      100
+     NAND3xp33_ASAP7_75t_SRAM       65
+     NAND4xp25_ASAP7_75t_SRAM     2153
+     NAND5xp2_ASAP7_75t_SRAM        10
+     NOR2xp33_ASAP7_75t_SRAM       599
+     NOR3xp33_ASAP7_75t_SRAM        59
+     NOR4xp25_ASAP7_75t_SRAM        37
+     NOR5xp2_ASAP7_75t_SRAM         22
+     O2A1O1Ixp33_ASAP7_75t_SRAM      4
      OA211x2_ASAP7_75t_SRAM          3
      OA21x2_ASAP7_75t_SRAM           2
-     OA222x2_ASAP7_75t_SRAM        198
-     OA22x2_ASAP7_75t_SRAM          10
-     OAI211xp5_ASAP7_75t_SRAM      205
-     OAI21xp33_ASAP7_75t_SRAM     1358
-     OAI221xp5_ASAP7_75t_SRAM       18
-     OAI222xp33_ASAP7_75t_SRAM    2724
-     OAI22xp33_ASAP7_75t_SRAM     4108
-     OAI31xp33_ASAP7_75t_SRAM        3
-     OR2x2_ASAP7_75t_SRAM           15
-     OR3x1_ASAP7_75t_SRAM         1321
-     OR4x1_ASAP7_75t_SRAM          565
-     OR5x1_ASAP7_75t_SRAM            2
-     XNOR2xp5_ASAP7_75t_SRAM        53
-     XOR2xp5_ASAP7_75t_SRAM         11
+     OA222x2_ASAP7_75t_SRAM        304
+     OA22x2_ASAP7_75t_SRAM          16
+     OAI211xp5_ASAP7_75t_SRAM      317
+     OAI21xp33_ASAP7_75t_SRAM     2168
+     OAI221xp5_ASAP7_75t_SRAM      107
+     OAI222xp33_ASAP7_75t_SRAM    2410
+     OAI22xp33_ASAP7_75t_SRAM     4169
+     OAI311xp33_ASAP7_75t_SRAM       1
+     OAI31xp33_ASAP7_75t_SRAM        5
+     OR2x2_ASAP7_75t_SRAM           11
+     OR3x1_ASAP7_75t_SRAM         1167
+     OR4x1_ASAP7_75t_SRAM          611
+     OR5x1_ASAP7_75t_SRAM            3
+     XNOR2xp5_ASAP7_75t_SRAM        44
+     XOR2xp5_ASAP7_75t_SRAM         17
 
-   Chip area for module '\unipim_window': 1966.973220
+   Chip area for module '\unipim_window': 2044.684620
+     of which used for sequential elements: 638.458200 (31.23%)
 

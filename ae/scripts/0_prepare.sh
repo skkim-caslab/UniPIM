@@ -26,7 +26,6 @@ rm -rf "$WORK"/src/simulator/logs "$WORK"/src/simulator/systolic_array_model/tem
     echo "cores       : $(nproc)"
     echo "python      : $($PYTHON --version 2>&1)"
     echo "yosys       : $("$YOSYS" -V 2>/dev/null || echo 'not found')"
-    echo "yosys09     : $("$YOSYS09" -V 2>/dev/null || echo 'not found')"
     echo "opensta     : $(echo 'puts "[sta::version] ([sta::git_sha1])"; exit' | "$STA" -no_init -no_splash 2>/dev/null | tail -1 || echo 'not found')"
     $PYTHON - <<'EOF' 2>/dev/null || true
 import importlib

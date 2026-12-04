@@ -2,10 +2,9 @@
 # GPU pruning runs use their own CUDA environment.
 #
 # Synthesis tools (not bundled; scripts use yosys / sta from PATH or YOSYS= / STA=):
-#   - Yosys 0.9 comes from apt below (block-size flow, and the 16 B array and
-#     UniPIM control-module reports of run_all.sh via YOSYS09).
-#   - The released DensePIM / CSR / COO / 32 B array reports used Yosys 0.53, which
-#     apt does not ship; build it from source if Table III must match exactly:
+#   - Yosys 0.9 comes from apt below (block-size flow).
+#   - The released data/synthesis/int8/ reports used Yosys 0.53, which apt does
+#     not ship; build it from source if Table III must match exactly:
 #       git clone -b yosys-0.53 https://github.com/YosysHQ/yosys && cd yosys && make -j && make install
 #   - OpenSTA is not packaged for Ubuntu 22.04; build it from source
 #     (https://github.com/The-OpenROAD-Project/OpenSTA, see its README for the

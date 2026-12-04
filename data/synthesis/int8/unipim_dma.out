@@ -3,60 +3,60 @@
 
 === unipim_dma ===
 
-   Number of wires:                340
-   Number of wire bits:            501
+   Number of wires:                389
+   Number of wire bits:            485
    Number of public wires:          11
    Number of public wire bits:     107
+   Number of ports:                 10
+   Number of port bits:             75
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                418
-     A2O1A1Ixp33_ASAP7_75t_SRAM     12
-     A2O1A1O1Ixp25_ASAP7_75t_SRAM      1
-     AND2x2_ASAP7_75t_SRAM           1
-     AND3x1_ASAP7_75t_SRAM           3
-     AND4x1_ASAP7_75t_SRAM           7
-     AND5x1_ASAP7_75t_SRAM           1
-     AO21x1_ASAP7_75t_SRAM          23
-     AO22x1_ASAP7_75t_SRAM           2
-     AOI211xp5_ASAP7_75t_SRAM       14
-     AOI21xp33_ASAP7_75t_SRAM       28
-     AOI311xp33_ASAP7_75t_SRAM       5
-     AOI31xp33_ASAP7_75t_SRAM        2
+   Number of cells:                402
+     A2O1A1Ixp33_ASAP7_75t_SRAM     11
+     A2O1A1O1Ixp25_ASAP7_75t_SRAM      9
+     AND2x2_ASAP7_75t_SRAM           3
+     AND4x1_ASAP7_75t_SRAM           4
+     AND5x1_ASAP7_75t_SRAM          10
+     AO21x1_ASAP7_75t_SRAM          30
+     AO22x1_ASAP7_75t_SRAM           3
+     AOI211xp5_ASAP7_75t_SRAM        1
+     AOI21xp33_ASAP7_75t_SRAM       13
+     AOI22xp33_ASAP7_75t_SRAM        5
+     AOI311xp33_ASAP7_75t_SRAM       6
+     AOI32xp33_ASAP7_75t_SRAM        4
      DFFASRHQNx1_ASAP7_75t_SRAM     51
      DFFHQNx1_ASAP7_75t_SRAM        21
-     INVx1_ASAP7_75t_SRAM           51
-     NAND2xp33_ASAP7_75t_SRAM       30
-     NAND3xp33_ASAP7_75t_SRAM        7
-     NAND4xp25_ASAP7_75t_SRAM        7
-     NAND5xp2_ASAP7_75t_SRAM         1
-     NOR2xp33_ASAP7_75t_SRAM        39
-     NOR3xp33_ASAP7_75t_SRAM         9
-     NOR4xp25_ASAP7_75t_SRAM        14
-     NOR5xp2_ASAP7_75t_SRAM          8
-     O2A1O1Ixp33_ASAP7_75t_SRAM     11
+     INVx1_ASAP7_75t_SRAM           45
+     NAND2xp33_ASAP7_75t_SRAM       36
+     NAND3xp33_ASAP7_75t_SRAM        4
+     NAND4xp25_ASAP7_75t_SRAM        8
+     NOR2xp33_ASAP7_75t_SRAM        16
+     NOR3xp33_ASAP7_75t_SRAM         1
+     NOR4xp25_ASAP7_75t_SRAM        11
+     NOR5xp2_ASAP7_75t_SRAM         14
+     O2A1O1Ixp33_ASAP7_75t_SRAM     19
      OA211x2_ASAP7_75t_SRAM          1
-     OA21x2_ASAP7_75t_SRAM           2
-     OA22x2_ASAP7_75t_SRAM           1
-     OAI211xp5_ASAP7_75t_SRAM        2
-     OAI21xp33_ASAP7_75t_SRAM       12
-     OAI221xp5_ASAP7_75t_SRAM        3
+     OA21x2_ASAP7_75t_SRAM           1
+     OAI211xp5_ASAP7_75t_SRAM        4
+     OAI21xp33_ASAP7_75t_SRAM       36
+     OAI221xp5_ASAP7_75t_SRAM        6
      OAI222xp33_ASAP7_75t_SRAM       1
      OAI22xp33_ASAP7_75t_SRAM        4
      OAI311xp33_ASAP7_75t_SRAM       1
-     OAI31xp33_ASAP7_75t_SRAM       23
-     OAI32xp33_ASAP7_75t_SRAM        3
-     OR2x2_ASAP7_75t_SRAM            2
-     OR3x1_ASAP7_75t_SRAM            3
-     OR4x1_ASAP7_75t_SRAM            3
+     OAI31xp33_ASAP7_75t_SRAM        4
+     OR2x2_ASAP7_75t_SRAM            3
+     OR3x1_ASAP7_75t_SRAM            6
+     OR4x1_ASAP7_75t_SRAM            2
      OR5x1_ASAP7_75t_SRAM            1
-     XNOR2xp5_ASAP7_75t_SRAM         6
-     XOR2xp5_ASAP7_75t_SRAM          2
+     XNOR2xp5_ASAP7_75t_SRAM         3
+     XOR2xp5_ASAP7_75t_SRAM          4
 
-   Chip area for module '\unipim_dma': 51.831900
+   Chip area for module '\unipim_dma': 51.846480
+     of which used for sequential elements: 25.456680 (49.10%)
 
-Startpoint: _746_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _697_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _779_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _774_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
 
@@ -64,47 +64,38 @@ Path Type: max
 ---------------------------------------------------------
    0.00    0.00   clock clk (rise edge)
    0.00    0.00   clock network delay (ideal)
-   0.00    0.00 ^ _746_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
-  82.77   82.77 v _746_/QN (DFFASRHQNx1_ASAP7_75t_SRAM)
-  21.36  104.13 ^ _329_/Y (INVx1_ASAP7_75t_SRAM)
-  23.67  127.80 v _378_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  23.80  151.59 ^ _379_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  25.01  176.60 v _380_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  23.45  200.05 ^ _381_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  25.00  225.05 v _382_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  23.92  248.97 ^ _383_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  24.05  273.02 v _384_/Y (A2O1A1Ixp33_ASAP7_75t_SRAM)
-  28.18  301.19 ^ _385_/Y (A2O1A1O1Ixp25_ASAP7_75t_SRAM)
-  42.38  343.58 v _386_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
- 143.48  487.06 ^ _436_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
-  91.51  578.57 ^ _630_/Y (AND4x1_ASAP7_75t_SRAM)
-  28.17  606.74 v _641_/Y (OAI222xp33_ASAP7_75t_SRAM)
-  47.17  653.91 ^ _642_/Y (NOR5xp2_ASAP7_75t_SRAM)
-  47.00  700.91 ^ _643_/Y (AND3x1_ASAP7_75t_SRAM)
-  25.43  726.34 ^ _655_/Y (AO21x1_ASAP7_75t_SRAM)
-   0.00  726.34 ^ _697_/D (DFFASRHQNx1_ASAP7_75t_SRAM)
-         726.34   data arrival time
+   0.00    0.00 ^ _779_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
+  70.70   70.70 ^ _779_/QN (DFFASRHQNx1_ASAP7_75t_SRAM)
+  30.44  101.14 v _379_/Y (INVx1_ASAP7_75t_SRAM)
+ 224.55  325.68 ^ _441_/Y (NAND2xp33_ASAP7_75t_SRAM)
+ 263.59  589.28 v _442_/Y (NOR2xp33_ASAP7_75t_SRAM)
+ 273.92  863.20 ^ _637_/Y (NAND2xp33_ASAP7_75t_SRAM)
+ 100.00  963.20 v _672_/Y (NOR2xp33_ASAP7_75t_SRAM)
+  38.39 1001.59 ^ _673_/Y (AOI21xp33_ASAP7_75t_SRAM)
+   0.00 1001.59 ^ _774_/D (DFFHQNx1_ASAP7_75t_SRAM)
+        1001.59   data arrival time
 
    1.06    1.06   clock clk (rise edge)
    0.00    1.06   clock network delay (ideal)
    0.00    1.06   clock reconvergence pessimism
-           1.06 ^ _697_/CLK (DFFASRHQNx1_ASAP7_75t_SRAM)
- -28.69  -27.63   library setup time
-         -27.63   data required time
+           1.06 ^ _774_/CLK (DFFHQNx1_ASAP7_75t_SRAM)
+ -37.08  -36.02   library setup time
+         -36.02   data required time
 ---------------------------------------------------------
-         -27.63   data required time
-        -726.34   data arrival time
+         -36.02   data required time
+        -1001.59   data arrival time
 ---------------------------------------------------------
-        -753.97   slack (VIOLATED)
+        -1037.61   slack (VIOLATED)
 
 
 Group                  Internal  Switching    Leakage      Total
-                          Power      Power      Power      Power
+                          Power      Power      Power      Power (Watts)
 ----------------------------------------------------------------
-Sequential             1.29e-01   4.28e-03   1.33e-08   1.33e-01  83.7%
-Combinational          1.68e-02   9.06e-03   9.67e-09   2.59e-02  16.3%
+Sequential             5.93e-02   8.48e-04   2.83e-09   6.01e-02  93.8%
+Combinational          2.13e-03   1.85e-03   3.25e-09   3.98e-03   6.2%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 ----------------------------------------------------------------
-Total                  1.46e-01   1.33e-02   2.29e-08   1.59e-01 100.0%
-                          91.6%       8.4%       0.0%
+Total                  6.14e-02   2.70e-03   6.08e-09   6.41e-02 100.0%
+                          95.8%       4.2%       0.0%

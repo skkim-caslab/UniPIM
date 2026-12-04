@@ -11,7 +11,7 @@ released data in `data/` and the claims of the paper.
 
 - Docker (recommended; the image contains every tool below)
 - Or natively: Python 3.9+ with `numpy pandas matplotlib scalesim==2.0.2 torch`,
-  Yosys 0.53, Yosys 0.9 and OpenSTA 2.7.0
+  Yosys 0.53 and OpenSTA 2.7.0
 - x86-64 Linux, 8 GB of RAM and about 4 GB of free disk space; no GPU is needed
 
 ### Setup
@@ -29,8 +29,8 @@ docker run -it --rm -v $(pwd):/workspace/UniPIM hpca2027_unipim_ae
 Runtime: about 20–40 minutes for the image build, which compiles Yosys 0.53 and
 OpenSTA 2.7.0 from source (add `--build-arg JOBS=4` on machines with little memory).
 
-To run natively instead: set `YOSYS=` (0.53), `YOSYS09=` (0.9) and `STA=` to the
-tool binaries and `export UNIPIM_HOME=$(pwd)`.
+To run natively instead: set `YOSYS=` and `STA=` to the tool binaries and
+`export UNIPIM_HOME=$(pwd)`.
 
 ## Running the Artifact
 
@@ -80,12 +80,12 @@ regenerated data reproduce the claims below (C4 perplexity budgets 16–30):
 | UniPIM-AB (32 B) throughput over the NPU | 2.2–2.7× | 2.21–2.68× |
 | UniPIM-AB (32 B) throughput over DensePIM | up to 29% | up to 29.5% |
 | UniPIM-AB (32 B) throughput over SparsePIM | up to 2.1× | up to 2.07× |
-| UniPIM-AB (16 B) throughput over the NPU | 2.3–2.8× | 2.32–2.79× |
+| UniPIM-AB (16 B) throughput over the NPU | 2.3–2.8× | 2.33–2.80× |
 | Energy saved vs. the NPU | 81–84% | 80.6–84.0% |
 | Energy saved vs. DensePIM | 7–23% | 6.9–23.3% |
 | Energy saved at PPL budget 20, vs. DensePIM / NPU | 16% / ~82% | 15.9% / 82.5% |
 | Logic-area overhead over DensePIM (Table III) | 6.2% | 6.2% |
-| Longest added-module delay (Table III) | below the DensePIM datapath | 1,415 ps vs. 1,584 ps |
+| Longest added-module delay (Table III) | below the DensePIM datapath | 1,560 ps vs. 1,584 ps |
 
 ## Customization
 
@@ -100,7 +100,6 @@ regenerated data reproduce the claims below (C4 perplexity budgets 16–30):
 
 - The simulator is deterministic, so the simulated latency does not depend on the
   host machine; only the runtime does.
-- The released DensePIM, CSR, COO and 32 B array reports were synthesized with
-  Yosys 0.53, and the 16 B array and UniPIM control-module reports with Yosys 0.9;
-  `src/verilog/run_all.sh` uses `YOSYS` and `YOSYS09` for them.
+- The released synthesis reports were produced with Yosys 0.53 and OpenSTA 2.7.0,
+  the versions in the Docker image.
 - `rm -rf ae/out` removes everything the artifact evaluation produced.

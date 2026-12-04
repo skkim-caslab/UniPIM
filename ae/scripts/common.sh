@@ -13,13 +13,12 @@ WORK="$OUT/work"
 RELEASED="$OUT/released"
 LOGS="$OUT/logs"
 
-# Yosys 0.53 for the array reports, Yosys 0.9 for the 16 B array and the UniPIM
-# control modules (the versions behind the released reports; see src/verilog/README.md)
+# Yosys 0.53 and OpenSTA 2.7.0, the versions behind the released reports
+# (see src/verilog/README.md)
 YOSYS="${YOSYS:-yosys}"
-YOSYS09="${YOSYS09:-$YOSYS}"
 STA="${STA:-sta}"
 PYTHON="${PYTHON:-python3}"
-export YOSYS YOSYS09 STA MPLBACKEND="${MPLBACKEND:-Agg}"
+export YOSYS STA MPLBACKEND="${MPLBACKEND:-Agg}"
 
 # Designs and sparsities of data/simulator/throughput.csv (14 designs x 17 sparsities)
 SIM_CONFIGS="npu densepim sigma spacea sparsepim psyncpim blockpim_nonab blockpim archab_w2 archab_w4 archab_w8 archab archab16 archab16_w8"

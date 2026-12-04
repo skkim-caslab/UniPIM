@@ -7,6 +7,8 @@
    Number of wire bits:            785
    Number of public wires:           4
    Number of public wire bits:     296
+   Number of ports:                  3
+   Number of port bits:            264
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
@@ -30,16 +32,19 @@
      OAI31xp33_ASAP7_75t_SRAM        2
 
    Chip area for module '\bitmap_ffo': 32.892480
+     of which used for sequential elements: 0.000000 (0.00%)
 
-Startpoint: full_bitmap[130] (input port)
+Startpoint: full_bitmap[34] (input port clocked by clk)
 Endpoint: dest_row[0] (output port clocked by clk)
 Path Group: clk
 Path Type: max
 
   Delay    Time   Description
 ---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
    0.00    0.00 v input external delay
-   0.00    0.00 v full_bitmap[130] (in)
+   0.00    0.00 v full_bitmap[34] (in)
   13.11   13.11 ^ _618_/Y (OAI21xp33_ASAP7_75t_SRAM)
   15.10   28.21 v _619_/Y (AOI21xp33_ASAP7_75t_SRAM)
   28.67   56.88 ^ _621_/Y (O2A1O1Ixp33_ASAP7_75t_SRAM)
@@ -70,12 +75,13 @@ Path Type: max
 
 
 Group                  Internal  Switching    Leakage      Total
-                          Power      Power      Power      Power
+                          Power      Power      Power      Power (Watts)
 ----------------------------------------------------------------
 Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
-Combinational          1.26e-14   6.04e-15   1.25e-08   1.25e-08 100.0%
+Combinational          5.06e-03   4.81e-03   3.44e-09   9.88e-03 100.0%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 ----------------------------------------------------------------
-Total                  1.26e-14   6.04e-15   1.25e-08   1.25e-08 100.0%
-                           0.0%       0.0%     100.0%
+Total                  5.06e-03   4.81e-03   3.44e-09   9.88e-03 100.0%
+                          51.3%      48.7%       0.0%
