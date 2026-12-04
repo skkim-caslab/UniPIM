@@ -60,7 +60,7 @@ UniPIM/
 │   ├── kv_long/       # Long-context KV eviction
 │   ├── moe_system/    # MoE decode throughput
 │   └── synthesis/     # Synthesis reports
-├── ae/                # Artifact evaluation: Docker image, run_all.sh, appendix
+├── ae/                # Artifact evaluation: Docker image and run_all.sh
 ├── Dockerfile         # Simulator, figure scripts and synthesis tools
 ├── requirements.txt
 └── CITATION.cff
