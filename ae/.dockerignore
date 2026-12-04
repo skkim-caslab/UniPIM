@@ -1,0 +1,2 @@
+# The image only installs the toolchain; the repository is bind-mounted at run time.
+*

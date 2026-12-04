@@ -1,0 +1,119 @@
+% Zenodo DOI of the archived artifact
+\providecommand{\AEDOI}{https://doi.org/10.5281/zenodo.XXXXXXX}
+\providecommand{\arch}{UniPIM}
+\providecommand{\archab}{UniPIM-AB}
+
+\section{Artifact Evaluation}
+\label{sec:ae}
+\subsection{Abstract}
+
+This artifact comprises the implementation of \arch, a bitmap-based block-sparse execution scheme for all-bank processing-in-memory (PIM), alongside the baseline designs evaluated in the paper (NPU, DensePIM, SIGMA, SpaceA, SparsePIM, pSyncPIM). It includes the Verilog RTL of the \arch{} datapath and control modules (bitmap find-first-one logic, staging window, DMA path, KV-cache table, and row compactor) and of the baseline PIM engines, which are synthesized using Yosys, OpenSTA, and the ASAP7 predictive 7\,nm standard cell library to evaluate area and delay. The synthesized per-operation timing is back-annotated into a command-accurate NPU + all-bank PIM simulator built on the open-source LLMCompass framework, which evaluates the decode latency of an OPT-6.7B decoder layer for 14 designs across 17 sparsity levels. A single script runs the whole chain on a CPU inside the provided Docker image, regenerating the synthesis reports and the simulator sweep and reproducing Figures 11(b) and 12(a)--(c) as well as Table III. Each design's operating point at a matched C4 perplexity budget is taken from the perplexity curves provided in the repository. Since the simulator works on layer dimensions and sparsity rather than model weights, no model download is required, and the reported cycles are independent of the host machine.
+
+\subsection{Artifact check-list (meta-information)}
+
+{\small
+\begin{itemize}
+  \item {\bf Algorithm: } Bitmap-based block pruning with all-bank (AB) count alignment, and block-sparse all-bank PIM execution
+  \item {\bf Program: } LLMCompass-based NPU + PIM simulator (Python), \arch{} RTL (Verilog)
+  \item {\bf Compilation: } Yosys 0.53 and 0.9 (RTL synthesis) and OpenSTA 2.7.0 (static timing analysis), all provided by the Docker image
+  \item {\bf Model: } OPT-6.7B (decoder-layer shapes)
+  \item {\bf Data set: } C4 perplexity curves of each pruning pattern (included in the repository)
+  \item {\bf Run-time environment: } Docker (recommended) on Linux, or Ubuntu 22.04 with Python 3.10
+  \item {\bf Hardware: } Standard x86-64 multi-core CPU, 8\,GB RAM; no GPU required
+  \item {\bf Execution: } Bash shell scripts and Python scripts
+  \item {\bf Metrics: } Decode throughput (speedup over the NPU), energy per token, logic area, critical-path delay
+  \item {\bf Output: } Figures (PNG/PDF), LaTeX table, and a comparison summary against the released results (Markdown)
+  \item {\bf Experiments: } RTL synthesis, decode-latency simulation, and energy model at matched perplexity budgets
+  \item {\bf How much disk space required (approximately)?: } $\sim$4\,GB (1.5\,GB Docker image, build cache, and outputs)
+  \item {\bf How much time is needed to prepare workflow (approximately)?: } 20--40 minutes (Docker image build, including the compilation of Yosys and OpenSTA)
+  \item {\bf How much time is needed to complete experiments (approximately)?: } $\sim$15 minutes on a desktop CPU (Intel Core i7-14700), 15--30 minutes on a laptop
+  \item {\bf Publicly available?: } Yes
+  \item {\bf Code licenses (if publicly available)?: } BSD 3-Clause (LLMCompass-derived simulator)
+  \item {\bf Workflow automation framework used?: } Docker, Bash/Shell scripts
+  \item {\bf Archived (provide DOI)?: } Yes (\url{\AEDOI})
+\end{itemize}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Description}
+
+\subsubsection{How to access}
+All source code, scripts, and configuration files are available at our GitHub repository: \url{https://github.com/skkim-caslab/UniPIM}. The artifact evaluation scripts and instructions are in the \texttt{ae/} directory (\texttt{ae/README.md}).
+
+\subsubsection{Hardware dependencies}
+A standard workstation or laptop with an x86-64 CPU and at least 8\,GB of main memory. No specialized hardware (GPUs, FPGAs, PIM devices) is required, as the artifact relies on command-accurate simulation and logic synthesis.
+
+\subsubsection{Software dependencies}
+We strongly recommend using Docker, since the image provides the exact versions of the synthesis tools behind the released reports (Yosys 0.53 and OpenSTA 2.7.0 built from source, and Yosys 0.9) together with the Python environment. The provided Docker image is based on Ubuntu 22.04.
+%
+If running natively, the required software includes a Linux OS, Python 3.9 or later, PyTorch (CPU build), \texttt{scalesim==2.0.2}, NumPy, pandas, and Matplotlib. Additionally, Yosys 0.53, Yosys 0.9, and OpenSTA 2.7.0 must be installed natively and selected with \texttt{YOSYS=}, \texttt{YOSYS09=}, and \texttt{STA=}. The ASAP7 standard cell library is included in the repository.
+
+\subsubsection{Data sets}
+The simulator models execution using structural metadata (layer dimensions, heads, and sparsity) rather than loading model weights, so no external multi-gigabyte datasets are needed. The C4 perplexity curves that determine each design's admissible sparsity at a given perplexity budget are provided in \texttt{data/pruning/}.
+
+\subsubsection{Models}
+The simulation represents one decoder layer of OPT-6.7B (hidden dimension 4096, 32 heads, 1K-token context, batch size one, INT8).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Installation}
+
+Evaluators can choose between our recommended Docker-based setup or a native setup.
+
+\vspace{1mm}
+\noindent\textbf{Option 1: Docker Environment (Highly Recommended)}
+\begin{enumerate}
+    \item Clone the repository:\\
+    \texttt{git clone} \url{https://github.com/skkim-caslab/UniPIM.git}
+    \item Build the Docker image from the repository root:\\
+    \texttt{cd UniPIM \&\& docker build -t hpca2027\_unipim\_ae -f ae/Dockerfile ae}
+    \item Run the container and mount the repository:\\
+    \texttt{docker run -it -{}-rm -v \$(pwd):/workspace/UniPIM hpca2027\_unipim\_ae}\\
+    \textit{(The environment variable \texttt{\$UNIPIM\_HOME} is automatically set to \texttt{/workspace/UniPIM} inside the container.)}
+\end{enumerate}
+
+\vspace{1mm}
+\noindent\textbf{Option 2: Native Environment (Alternative)}
+\begin{enumerate}
+    \item Clone the repository and set the environment variable:\\
+    \texttt{export UNIPIM\_HOME=/path/to/your/UniPIM}
+    \item Set up the Python environment:\\
+    \texttt{pip install numpy pandas matplotlib scalesim==2.0.2 torch}
+    \item Install Yosys 0.53, Yosys 0.9, and OpenSTA 2.7.0 on your host system (see \texttt{ae/Dockerfile} for the exact versions and build steps) and set \texttt{YOSYS}, \texttt{YOSYS09}, and \texttt{STA} to their binaries.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Experiment workflow}
+
+Execute the following command from the \texttt{\$UNIPIM\_HOME} directory (either inside the Docker container or in the native environment) to run all steps:\\
+\texttt{bash ae/run\_all.sh}
+
+The script leaves the repository unchanged: it regenerates the results in a copy under \texttt{ae/out/work/} and keeps the released results in \texttt{ae/out/released/}. Each step can also be run separately (\texttt{bash ae/run\_all.sh <step>}):
+\begin{enumerate}
+    \item \textbf{Prepare (\texttt{prepare}):} copies the repository, removes the released synthesis reports and simulator sweep from the working copy, and records the tool versions.
+    \item \textbf{Synthesize Hardware Modules (\texttt{synthesis}, $\sim$7\,min):} synthesizes the \arch{} modules and the baseline PIM engines (\texttt{src/verilog/run\_all.sh}) and writes 17 reports.
+    \item \textbf{Simulate Decode Latency (\texttt{simulation}, $\sim$6\,min):} runs the simulator sweep (\texttt{src/simulator/measure\_throughput.py}) for 14 designs at 17 sparsity levels using the regenerated PIM timing.
+    \item \textbf{Reproduce Figures and Table (\texttt{figures}, $\sim$1\,min):} draws Figures 11(b) and 12(a)--(c) and Table III from the regenerated data and, for side-by-side comparison, from the released data.
+    \item \textbf{Compare (\texttt{compare}):} compares the regenerated and released results and recomputes the paper's headline claims (\texttt{ae/out/summary.md}).
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Evaluation and expected results}
+
+The figures are written to \texttt{ae/out/figures/reproduced/} (and, drawn from the released data, to \texttt{ae/out/figures/released/}); \texttt{ae/out/summary.md} reports each check as PASS or FAIL.
+\begin{itemize}
+    \item \textbf{Figure 11(b) (Throughput vs.\ sparsity):} Shows NPU-normalized decode throughput of every design across weight sparsity, with \archab{} exceeding the index-based sparse PIM designs.
+    \item \textbf{Figure 12(a) (Throughput at matched perplexity):} At C4 perplexity budgets of 16--30, \archab{} with 32-byte blocks reaches 2.2--2.7$\times$ the NPU throughput (up to 29\% over DensePIM and up to 2.1$\times$ over SparsePIM), and 2.3--2.8$\times$ with 16-byte blocks.
+    \item \textbf{Figure 12(b, c) (Energy):} \archab{} reduces energy per token by 81--84\% relative to the NPU and by 7--23\% relative to DensePIM (16\% at a perplexity budget of 20).
+    \item \textbf{Table III (Hardware cost):} Logic area and critical-path delay of the added modules, with a total logic-area overhead of 6.2\% over the eight-bank DensePIM array, and no added module exceeding the critical-path delay of the existing datapath.
+\end{itemize}
+In our runs, the regenerated simulator sweep and the values of Figures 11(b) and 12(a)--(c) are identical to the released ones, and the area and delay of every synthesis report match within 1.4\% and 0.7\%, respectively.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Experiment customization}
+
+Evaluators can customize the experiments by modifying the parameters in \texttt{ae/scripts/common.sh}. For example, changing the evaluated designs (\texttt{SIM\_CONFIGS}) or the sparsity grid (\texttt{SIM\_SPARSITIES}) extends the sweep of Figure 11(b), and the perplexity budgets and energy coefficients of Figure 12 can be changed through the options of \texttt{src/ae/figure12/plot\_energy.py} (e.g., \mbox{\texttt{-{}-budgets}} and \mbox{\texttt{-{}-e-bit}}).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Notes}
+
+The simulator is deterministic, so the simulated latency does not depend on the host machine; only the execution time varies with the host CPU. The released DensePIM, CSR, COO, and 32-byte array reports were synthesized with Yosys 0.53, and the 16-byte array and \arch{} control-module reports with Yosys 0.9; \texttt{src/verilog/run\_all.sh} uses the same version for each report, and the Docker image provides both.

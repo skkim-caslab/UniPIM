@@ -52,3 +52,14 @@ src/verilog/dense_stackpim16/.t_*
 .DS_Store
 .vscode/
 .idea/
+
+# ----------------------------------------------------------------------------
+# Artifact evaluation outputs (ae/)
+# ----------------------------------------------------------------------------
+ae/out/
+ae/appendix/*.aux
+ae/appendix/*.log
+ae/appendix/*.out
+ae/appendix/*.fls
+ae/appendix/*.fdb_latexmk
+ae/appendix/*.synctex.gz
