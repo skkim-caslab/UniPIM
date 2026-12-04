@@ -20,8 +20,11 @@ MODS=${@:-"bitmap_ffo unipim_window unipim_window_ctrl unipim_dma \
 
 for m in $MODS; do
     echo "===== $m ====="
+    # bitmap_ffo is combinational: its constraint launches the inputs from the
+    # clock so that the input-to-output path is timed
     if [ "$m" = "bitmap_ffo" ]; then SRC=../dense_stackpim/dense_stackpim.v
-    else SRC=unipim.v; fi
+        SDC=../config/constraints_940MHz_inputs.sdc
+    else SRC=unipim.v; SDC=../config/constraints_940MHz.sdc; fi
 
     cat > .synth_$m.ys <<YS
 read_verilog -sv $SRC
@@ -44,7 +47,7 @@ YS
 read_liberty ../libs/asap7.lib
 read_verilog synthesized_$m.v
 link_design $m
-read_sdc ../config/constraints_940MHz.sdc
+read_sdc $SDC
 report_checks -path_delay max >> $OUT/$m.out
 report_power >> $OUT/$m.out
 TCL

@@ -19,23 +19,27 @@ Shared files: `config/constraints_940MHz.sdc` (clock constraint) and
 ## Tools
 
 The scripts call `yosys` and `sta` (OpenSTA) from `PATH`; set `YOSYS=` and
-`STA=` to use other binaries. Versions behind the released reports:
+`STA=` to use other binaries. `run_all.sh` takes a second Yosys, `YOSYS09=`
+(default: `YOSYS`), for the reports that were produced with Yosys 0.9.
+Versions behind the released reports:
 
 | Flow | Reports | Yosys | OpenSTA |
 |---|---|---|---|
-| `run_all.sh` (Table III, simulator timing) | `data/synthesis/int8/` | 0.53 | the matching build of the same period |
+| `run_all.sh` | `dense`, `csr`, `coo`, `dense_stackpim_32` | 0.53+101 (`YOSYS`) | 2.7.0 |
+| `run_all.sh` | `dense_stackpim_16`, `bitmap_ffo`, `unipim_*` | 0.9 (`YOSYS09`) | 2.7.0 |
 | `granularity/run.sh` (Fig. 10e) | `data/synthesis/granularity/` | 0.9 | 2.0.17 (+ Icarus Verilog 11) |
 
-Ubuntu 22.04's apt provides Yosys 0.9 (used by the Docker image); Yosys 0.53
-has to be built from source (`git clone -b yosys-0.53
-https://github.com/YosysHQ/yosys`, then `make && make install`). With Yosys
-0.9, `run_all.sh` still runs but the dense / CSR / COO arrays map to about 10 %
-larger areas than the released reports.
+Ubuntu 22.04's apt provides Yosys 0.9; Yosys 0.53 has to be built from source
+(`git clone -b yosys-0.53 https://github.com/YosysHQ/yosys`, then `make && make
+install`). `ae/Dockerfile` builds both, with OpenSTA 2.7.0. With Yosys 0.9 for
+every module, the dense / CSR / COO arrays map to about 10% larger areas than
+the released reports.
 
 ## Running
 
 ```bash
 bash run_all.sh          # writes data/synthesis/int8/*.out
+# or: YOSYS=/path/to/yosys-0.53 YOSYS09=/path/to/yosys-0.9 STA=/path/to/sta bash run_all.sh
 python3 ../ae/table3/make_hw_table.py
 ```
 
