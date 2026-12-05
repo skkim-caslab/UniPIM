@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 title: "UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory"
 repository-code: "https://github.com/skkim-caslab/UniPIM"
+doi: "10.5281/zenodo.24816963"
 authors:
   - family-names: Kim
     given-names: Seulki

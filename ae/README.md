@@ -1,9 +1,15 @@
 # UniPIM Artifact Evaluation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24816963.svg)](https://doi.org/10.5281/zenodo.24816963)
+
 This directory contains the artifact-evaluation scripts of **UniPIM** (HPCA 2027).
 They regenerate Table III, Fig. 11(b) and Fig. 12(a–c) on a CPU, from RTL
 synthesis through decode-latency simulation, and check the results against the
 released data in `data/` and the claims of the paper.
+
+The archived artifact is available on Zenodo at
+[https://doi.org/10.5281/zenodo.24816963](https://doi.org/10.5281/zenodo.24816963)
+(version `hpca27_ae`, matching the `hpca27_ae` tag of this repository).
 
 ## Getting Started
 

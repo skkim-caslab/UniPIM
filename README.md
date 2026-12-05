@@ -1,6 +1,7 @@
 # UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory
 
 [![Paper](https://img.shields.io/badge/HPCA-2027-blue)](https://caslab-yonsei.github.io/publications/hpca27-skim/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24816963.svg)](https://doi.org/10.5281/zenodo.24816963)
 <!-- Add once the DOI is assigned:
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FHPCA.2027.XXXXX-blue)](https://doi.org/10.1109/HPCA.2027.XXXXX)
 -->
@@ -11,7 +12,7 @@ This repository contains the pruning code, simulator, RTL and figure scripts of 
 > Seulki Kim<sup>1</sup>, Yewon Jang<sup>2</sup>, Yunhyeong Jeon<sup>1</sup>, Kyeonghyeon Ryu<sup>1</sup>, Daehoon Kim<sup>2</sup><br>
 > <sup>1</sup>DGIST, <sup>2</sup>Yonsei University<br>
 > *IEEE International Symposium on High-Performance Computer Architecture (HPCA)*, 2027 (to appear)<br>
-> [[Project Page]](https://caslab-yonsei.github.io/publications/hpca27-skim/) <!-- [[IEEE Xplore]](https://ieeexplore.ieee.org/document/XXXXXXXX) [[DOI]](https://doi.org/10.1109/HPCA.2027.XXXXX) -->
+> [[Project Page]](https://caslab-yonsei.github.io/publications/hpca27-skim/) [[Artifact (Zenodo)]](https://doi.org/10.5281/zenodo.24816963) <!-- [[IEEE Xplore]](https://ieeexplore.ieee.org/document/XXXXXXXX) [[DOI]](https://doi.org/10.1109/HPCA.2027.XXXXX) -->
 
 ## Abstract
 
